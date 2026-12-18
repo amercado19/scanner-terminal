@@ -1,5 +1,441 @@
 {
   "active": {
+    "HIMS 13C 2027-01-15": {
+      "checks": [
+        {
+          "detail": "call",
+          "name": "right",
+          "passed": true
+        },
+        {
+          "detail": "$1.17 in $0.75-$3.00",
+          "name": "premium",
+          "passed": true
+        },
+        {
+          "detail": "$116 <= $300 (0.39% acct)",
+          "name": "budget",
+          "passed": true
+        },
+        {
+          "detail": "28 in 21-60",
+          "name": "dte",
+          "passed": true
+        },
+        {
+          "detail": "4538 >= 1000",
+          "name": "open_interest",
+          "passed": true
+        },
+        {
+          "detail": "281 >= 100",
+          "name": "volume",
+          "passed": true
+        },
+        {
+          "detail": "9.4% <= 10%",
+          "name": "bid_ask",
+          "passed": true
+        },
+        {
+          "detail": "1.51%/day <= 3.0%",
+          "name": "theta_burden",
+          "passed": true
+        }
+      ],
+      "contract_id": "HIMS 13C 2027-01-15",
+      "current_iv": 0.6946,
+      "current_option_pct": 0.0,
+      "current_premium": 1.165,
+      "current_status": "NEW",
+      "current_underlying": 13.23,
+      "current_underlying_pct": 0.0,
+      "days_qualified": 1,
+      "descriptors": {
+        "bid_ask_pct": 9.4,
+        "break_even": 14.16,
+        "break_even_move_pct": 7.06,
+        "days_to_earnings": null,
+        "delta": 0.587,
+        "earnings_in_window": null,
+        "hv": 0.8921,
+        "iv": 0.6946,
+        "iv_vs_hv": "CHEAP",
+        "open_interest": 4538,
+        "theta": -0.0176,
+        "theta_burden_pct_day": 1.51,
+        "volume": 281
+      },
+      "dte": 28,
+      "entry_premium": 1.165,
+      "entry_reason": "re-entered (re-passed filters)",
+      "exit_reason": null,
+      "exited_at": null,
+      "expiration": "2027-01-15",
+      "first_detected": "2026-12-18T18:42:48+00:00",
+      "highest_option": 1.165,
+      "highest_option_pct": 0.0,
+      "highest_underlying": 13.23,
+      "highest_underlying_pct": 0.0,
+      "history": [
+        {
+          "dte": 28,
+          "event": "reentered",
+          "iv": 0.6946,
+          "premium": 1.165,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 13.23
+        }
+      ],
+      "iv_at_detection": 0.6946,
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
+      "lowest_option": 1.165,
+      "lowest_option_pct": 0.0,
+      "lowest_underlying": 13.23,
+      "lowest_underlying_pct": 0.0,
+      "mae_option": 0.0,
+      "mae_underlying": 0.0,
+      "mfe_option": 0.0,
+      "mfe_underlying": 0.0,
+      "observations": [
+        {
+          "ask": 1.22,
+          "bid": 1.11,
+          "bid_ask_pct": 9.4,
+          "delta": 0.587,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6946,
+          "mid": 1.165,
+          "observed_lag_sec": 928,
+          "open_interest": 4538,
+          "option_quote_ts": "2026-12-18T12:56:12",
+          "passed": true,
+          "premium": 1.165,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:20",
+          "theta": -0.0176,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 13.23,
+          "volume": 281
+        }
+      ],
+      "occ_symbol": "HIMS270115C00013000",
+      "paper_position": {
+        "current_ask": 1.22,
+        "current_bid": 1.11,
+        "current_dte": 28,
+        "current_mid": 1.165,
+        "current_pct": 0.0,
+        "current_stop_level": 0.8155,
+        "current_underlying": 13.23,
+        "current_underlying_pct": 0.0,
+        "days_held": 1,
+        "entry_ask": 1.22,
+        "entry_bid": 1.11,
+        "entry_delta": 0.587,
+        "entry_dte": 28,
+        "entry_iv": 0.6946,
+        "entry_mid": 1.165,
+        "entry_theta": -0.0176,
+        "entry_ts": "2026-12-18T18:42:48+00:00",
+        "entry_underlying": 13.23,
+        "exit_note": null,
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_ts": null,
+        "feed_health": "DELAYED",
+        "feed_mode": "DELAYED",
+        "feed_provider": "cboe",
+        "highest_mid": 1.165,
+        "highest_pct": 0.0,
+        "highest_underlying": 13.23,
+        "highest_underlying_pct": 0.0,
+        "initial_stop_level": 0.8155,
+        "last_entry_evaluation_time": "2026-12-18T18:42:48+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
+        "latest_qualification_state": "QUALIFIES",
+        "lowest_mid": 1.165,
+        "lowest_pct": 0.0,
+        "lowest_underlying": 13.23,
+        "lowest_underlying_pct": 0.0,
+        "mae": 0.0,
+        "market_session_state": "REGULAR",
+        "mfe": 0.0,
+        "observations": [
+          {
+            "ask": 1.22,
+            "bid": 1.11,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.165,
+            "observed_lag_sec": 928,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:20",
+            "stop_level": null,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 13.23
+          }
+        ],
+        "observed_lag": 928,
+        "observed_lag_sec": 928,
+        "params": {
+          "dte_stop": 14,
+          "entry_price": "mid",
+          "exit_price": "bid",
+          "initial_stop_pct": 30.0,
+          "time_stop_trading_days": 7,
+          "trailing_activation_pct": 25.0,
+          "trailing_distance_pct": 20.0
+        },
+        "policy_version": "paper-policy.v1",
+        "provider_quote_timestamp": "2026-12-18T13:27:20",
+        "quote_ts": "2026-12-18T13:27:20",
+        "status": "ACTIVE",
+        "trading_days_remaining": 6,
+        "trailing_active": false,
+        "trailing_high": null,
+        "trailing_stop_level": null,
+        "waiting_reason": null
+      },
+      "premium_change": 0.0,
+      "research_left_reason": null,
+      "research_status": "ACTIVE",
+      "research_status_log": [
+        {
+          "status": "NEW",
+          "ts": "2026-12-18T18:42:48+00:00"
+        }
+      ],
+      "right": "call",
+      "scan_count": 1,
+      "strike": 13.0,
+      "symbol": "HIMS",
+      "underlying_at_detection": 13.23
+    },
+    "HIMS 14P 2027-01-15": {
+      "checks": [
+        {
+          "detail": "put",
+          "name": "right",
+          "passed": true
+        },
+        {
+          "detail": "$1.46 in $0.75-$3.00",
+          "name": "premium",
+          "passed": true
+        },
+        {
+          "detail": "$146 <= $300 (0.49% acct)",
+          "name": "budget",
+          "passed": true
+        },
+        {
+          "detail": "28 in 21-60",
+          "name": "dte",
+          "passed": true
+        },
+        {
+          "detail": "11301 >= 1000",
+          "name": "open_interest",
+          "passed": true
+        },
+        {
+          "detail": "178 >= 100",
+          "name": "volume",
+          "passed": true
+        },
+        {
+          "detail": "3.4% <= 10%",
+          "name": "bid_ask",
+          "passed": true
+        },
+        {
+          "detail": "1.22%/day <= 3.0%",
+          "name": "theta_burden",
+          "passed": true
+        }
+      ],
+      "contract_id": "HIMS 14P 2027-01-15",
+      "current_iv": 0.7132,
+      "current_option_pct": 0.0,
+      "current_premium": 1.4649999999999999,
+      "current_status": "NEW",
+      "current_underlying": 13.23,
+      "current_underlying_pct": 0.0,
+      "days_qualified": 1,
+      "descriptors": {
+        "bid_ask_pct": 3.4,
+        "break_even": 12.54,
+        "break_even_move_pct": -5.26,
+        "days_to_earnings": null,
+        "delta": -0.574,
+        "earnings_in_window": null,
+        "hv": 0.8921,
+        "iv": 0.7132,
+        "iv_vs_hv": "CHEAP",
+        "open_interest": 11301,
+        "theta": -0.0178,
+        "theta_burden_pct_day": 1.22,
+        "volume": 178
+      },
+      "dte": 28,
+      "entry_premium": 1.4649999999999999,
+      "entry_reason": "re-entered (re-passed filters)",
+      "exit_reason": null,
+      "exited_at": null,
+      "expiration": "2027-01-15",
+      "first_detected": "2026-12-18T18:42:48+00:00",
+      "highest_option": 1.4649999999999999,
+      "highest_option_pct": 0.0,
+      "highest_underlying": 13.23,
+      "highest_underlying_pct": 0.0,
+      "history": [
+        {
+          "dte": 28,
+          "event": "reentered",
+          "iv": 0.7132,
+          "premium": 1.4649999999999999,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 13.23
+        }
+      ],
+      "iv_at_detection": 0.7132,
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
+      "lowest_option": 1.4649999999999999,
+      "lowest_option_pct": 0.0,
+      "lowest_underlying": 13.23,
+      "lowest_underlying_pct": 0.0,
+      "mae_option": 0.0,
+      "mae_underlying": -0.0,
+      "mfe_option": 0.0,
+      "mfe_underlying": -0.0,
+      "observations": [
+        {
+          "ask": 1.49,
+          "bid": 1.44,
+          "bid_ask_pct": 3.4,
+          "delta": -0.574,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.7132,
+          "mid": 1.4649999999999999,
+          "observed_lag_sec": 928,
+          "open_interest": 11301,
+          "option_quote_ts": "2026-12-18T13:13:15",
+          "passed": true,
+          "premium": 1.4649999999999999,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:20",
+          "theta": -0.0178,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 13.23,
+          "volume": 178
+        }
+      ],
+      "occ_symbol": "HIMS270115P00014000",
+      "paper_position": {
+        "current_ask": 1.49,
+        "current_bid": 1.44,
+        "current_dte": 28,
+        "current_mid": 1.4649999999999999,
+        "current_pct": 0.0,
+        "current_stop_level": 1.0255,
+        "current_underlying": 13.23,
+        "current_underlying_pct": 0.0,
+        "days_held": 1,
+        "entry_ask": 1.49,
+        "entry_bid": 1.44,
+        "entry_delta": -0.574,
+        "entry_dte": 28,
+        "entry_iv": 0.7132,
+        "entry_mid": 1.4649999999999999,
+        "entry_theta": -0.0178,
+        "entry_ts": "2026-12-18T18:42:48+00:00",
+        "entry_underlying": 13.23,
+        "exit_note": null,
+        "exit_price": null,
+        "exit_reason": null,
+        "exit_ts": null,
+        "feed_health": "DELAYED",
+        "feed_mode": "DELAYED",
+        "feed_provider": "cboe",
+        "highest_mid": 1.4649999999999999,
+        "highest_pct": 0.0,
+        "highest_underlying": 13.23,
+        "highest_underlying_pct": 0.0,
+        "initial_stop_level": 1.0255,
+        "last_entry_evaluation_time": "2026-12-18T18:42:48+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
+        "latest_qualification_state": "QUALIFIES",
+        "lowest_mid": 1.4649999999999999,
+        "lowest_pct": 0.0,
+        "lowest_underlying": 13.23,
+        "lowest_underlying_pct": 0.0,
+        "mae": 0.0,
+        "market_session_state": "REGULAR",
+        "mfe": 0.0,
+        "observations": [
+          {
+            "ask": 1.49,
+            "bid": 1.44,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.4649999999999999,
+            "observed_lag_sec": 928,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:20",
+            "stop_level": null,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 13.23
+          }
+        ],
+        "observed_lag": 928,
+        "observed_lag_sec": 928,
+        "params": {
+          "dte_stop": 14,
+          "entry_price": "mid",
+          "exit_price": "bid",
+          "initial_stop_pct": 30.0,
+          "time_stop_trading_days": 7,
+          "trailing_activation_pct": 25.0,
+          "trailing_distance_pct": 20.0
+        },
+        "policy_version": "paper-policy.v1",
+        "provider_quote_timestamp": "2026-12-18T13:27:20",
+        "quote_ts": "2026-12-18T13:27:20",
+        "status": "ACTIVE",
+        "trading_days_remaining": 6,
+        "trailing_active": false,
+        "trailing_high": null,
+        "trailing_stop_level": null,
+        "waiting_reason": null
+      },
+      "premium_change": 0.0,
+      "research_left_reason": null,
+      "research_status": "ACTIVE",
+      "research_status_log": [
+        {
+          "status": "NEW",
+          "ts": "2026-12-18T18:42:48+00:00"
+        }
+      ],
+      "right": "put",
+      "scan_count": 1,
+      "strike": 14.0,
+      "symbol": "HIMS",
+      "underlying_at_detection": 13.23
+    },
     "KO 100C 2027-01-15": {
       "checks": [
         {
@@ -58,7 +494,7 @@
         "days_to_earnings": null,
         "delta": 0.247,
         "earnings_in_window": null,
-        "hv": 0.158,
+        "hv": 0.1572,
         "iv": 0.1944,
         "iv_vs_hv": "FAIR",
         "open_interest": 9502,
@@ -556,11 +992,19 @@
           "reason": "bid/ask too wide",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 0.81,
+          "reason": "bid/ask too wide",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0
         }
       ],
       "iv_at_detection": 0.1934,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 0.745,
       "lowest_option_pct": -15.34,
       "lowest_underlying": 94.32,
@@ -1889,6 +2333,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0,
           "volume": 977
+        },
+        {
+          "ask": 0.86,
+          "bid": 0.76,
+          "bid_ask_pct": 12.3,
+          "delta": 0.247,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.1944,
+          "mid": 0.81,
+          "observed_lag_sec": 682969,
+          "open_interest": 9502,
+          "option_quote_ts": "2026-12-10T15:56:07",
+          "passed": false,
+          "premium": 0.81,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-10T15:59:59",
+          "theta": -0.0254,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0,
+          "volume": 977
         }
       ],
       "occ_symbol": "KO270115C00100000",
@@ -1924,7 +2390,7 @@
         "highest_underlying_pct": 0.31,
         "initial_stop_level": 0.616,
         "last_entry_evaluation_time": "2026-12-03T15:59:21+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 0.745,
         "lowest_pct": -15.34,
@@ -2189,10 +2655,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 95.0
+          },
+          {
+            "ask": 0.86,
+            "bid": 0.76,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 0.81,
+            "observed_lag_sec": 682969,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-10T15:59:59",
+            "stop_level": 0.616,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 95.0
           }
         ],
         "observed_lag": 955,
-        "observed_lag_sec": 681320,
+        "observed_lag_sec": 682969,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -2236,7 +2718,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 60,
+      "scan_count": 61,
       "strike": 100.0,
       "symbol": "KO",
       "underlying_at_detection": 94.71
@@ -2299,7 +2781,7 @@
         "days_to_earnings": null,
         "delta": -0.188,
         "earnings_in_window": null,
-        "hv": 0.158,
+        "hv": 0.1572,
         "iv": 0.2235,
         "iv_vs_hv": "RICH",
         "open_interest": 11856,
@@ -2798,11 +3280,19 @@
           "reason": "premium <$0.75",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 0.7,
+          "reason": "premium <$0.75",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0
         }
       ],
       "iv_at_detection": 0.2108,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 0.52,
       "lowest_option_pct": -38.46,
       "lowest_underlying": 94.32,
@@ -4131,6 +4621,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0,
           "volume": 756
+        },
+        {
+          "ask": 0.73,
+          "bid": 0.67,
+          "bid_ask_pct": 8.6,
+          "delta": -0.188,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.2235,
+          "mid": 0.7,
+          "observed_lag_sec": 682969,
+          "open_interest": 11856,
+          "option_quote_ts": "2026-12-10T15:59:46",
+          "passed": false,
+          "premium": 0.7,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-10T15:59:59",
+          "theta": -0.025,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0,
+          "volume": 756
         }
       ],
       "occ_symbol": "KO270115P00090000",
@@ -4166,7 +4678,7 @@
         "highest_underlying_pct": 0.31,
         "initial_stop_level": 0.5915,
         "last_entry_evaluation_time": "2026-12-03T15:59:21+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 0.7,
         "lowest_pct": -17.16,
@@ -4431,10 +4943,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 95.0
+          },
+          {
+            "ask": 0.73,
+            "bid": 0.67,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 0.7,
+            "observed_lag_sec": 682969,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-10T15:59:59",
+            "stop_level": 0.5915,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 95.0
           }
         ],
         "observed_lag": 955,
-        "observed_lag_sec": 681320,
+        "observed_lag_sec": 682969,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -4469,7 +4997,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 60,
+      "scan_count": 61,
       "strike": 90.0,
       "symbol": "KO",
       "underlying_at_detection": 94.71
@@ -4532,7 +5060,7 @@
         "days_to_earnings": null,
         "delta": -0.304,
         "earnings_in_window": null,
-        "hv": 0.158,
+        "hv": 0.1572,
         "iv": 0.2146,
         "iv_vs_hv": "RICH",
         "open_interest": 6058,
@@ -4998,11 +5526,19 @@
           "premium": 1.275,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.2146,
+          "premium": 1.275,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0
         }
       ],
       "iv_at_detection": 0.2023,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 0.915,
       "lowest_option_pct": -37.54,
       "lowest_underlying": 94.74,
@@ -6243,6 +6779,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0,
           "volume": 2784
+        },
+        {
+          "ask": 1.33,
+          "bid": 1.22,
+          "bid_ask_pct": 8.6,
+          "delta": -0.304,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.2146,
+          "mid": 1.275,
+          "observed_lag_sec": 682969,
+          "open_interest": 6058,
+          "option_quote_ts": "2026-12-10T15:57:05",
+          "passed": true,
+          "premium": 1.275,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-10T15:59:59",
+          "theta": -0.0313,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0,
+          "volume": 2784
         }
       ],
       "occ_symbol": "KO270115P00092500",
@@ -6278,7 +6836,7 @@
         "highest_underlying_pct": 0.27,
         "initial_stop_level": 1.0255,
         "last_entry_evaluation_time": "2026-12-03T18:39:44+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.275,
         "lowest_pct": -12.97,
@@ -6479,10 +7037,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 95.0
+          },
+          {
+            "ask": 1.33,
+            "bid": 1.22,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.275,
+            "observed_lag_sec": 682969,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-10T15:59:59",
+            "stop_level": 1.0255,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 95.0
           }
         ],
         "observed_lag": 910,
-        "observed_lag_sec": 681320,
+        "observed_lag_sec": 682969,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -6521,7 +7095,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 56,
+      "scan_count": 57,
       "strike": 92.5,
       "symbol": "KO",
       "underlying_at_detection": 94.74
@@ -6584,7 +7158,7 @@
         "days_to_earnings": null,
         "delta": 0.555,
         "earnings_in_window": null,
-        "hv": 0.158,
+        "hv": 0.1572,
         "iv": 0.1993,
         "iv_vs_hv": "RICH",
         "open_interest": 6909,
@@ -7082,11 +7656,19 @@
           "premium": 2.71,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.1993,
+          "premium": 2.71,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0
         }
       ],
       "iv_at_detection": 0.1951,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 2.4299999999999997,
       "lowest_option_pct": -8.99,
       "lowest_underlying": 94.32,
@@ -8415,6 +8997,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0,
           "volume": 532
+        },
+        {
+          "ask": 2.8,
+          "bid": 2.62,
+          "bid_ask_pct": 6.6,
+          "delta": 0.555,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.1993,
+          "mid": 2.71,
+          "observed_lag_sec": 682969,
+          "open_interest": 6909,
+          "option_quote_ts": "2026-12-10T15:50:36",
+          "passed": true,
+          "premium": 2.71,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-10T15:59:59",
+          "theta": -0.0332,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0,
+          "volume": 532
         }
       ],
       "occ_symbol": "KO270115C00095000",
@@ -8450,7 +9054,7 @@
         "highest_underlying_pct": 0.31,
         "initial_stop_level": 1.869,
         "last_entry_evaluation_time": "2026-12-03T15:59:21+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 2.4299999999999997,
         "lowest_pct": -8.99,
@@ -8715,10 +9319,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 95.0
+          },
+          {
+            "ask": 2.8,
+            "bid": 2.62,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.71,
+            "observed_lag_sec": 682969,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-10T15:59:59",
+            "stop_level": 1.869,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 95.0
           }
         ],
         "observed_lag": 955,
-        "observed_lag_sec": 681320,
+        "observed_lag_sec": 682969,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -8757,7 +9377,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 60,
+      "scan_count": 61,
       "strike": 95.0,
       "symbol": "KO",
       "underlying_at_detection": 94.71
@@ -8820,7 +9440,7 @@
         "days_to_earnings": null,
         "delta": -0.456,
         "earnings_in_window": null,
-        "hv": 0.158,
+        "hv": 0.1572,
         "iv": 0.2085,
         "iv_vs_hv": "RICH",
         "open_interest": 5042,
@@ -9335,11 +9955,19 @@
           "premium": 2.21,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.2085,
+          "premium": 2.21,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0
         }
       ],
       "iv_at_detection": 0.1906,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.725,
       "lowest_option_pct": -23.33,
       "lowest_underlying": 94.32,
@@ -10712,6 +11340,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0,
           "volume": 1120
+        },
+        {
+          "ask": 2.3,
+          "bid": 2.12,
+          "bid_ask_pct": 8.1,
+          "delta": -0.456,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.2085,
+          "mid": 2.21,
+          "observed_lag_sec": 682969,
+          "open_interest": 5042,
+          "option_quote_ts": "2026-12-10T15:45:42",
+          "passed": true,
+          "premium": 2.21,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-10T15:59:59",
+          "theta": -0.0345,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0,
+          "volume": 1120
         }
       ],
       "occ_symbol": "KO270115P00095000",
@@ -10747,7 +11397,7 @@
         "highest_underlying_pct": 0.23,
         "initial_stop_level": 1.575,
         "last_entry_evaluation_time": "2026-12-02T15:31:42+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 2.135,
         "lowest_pct": -5.11,
@@ -11044,10 +11694,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 95.0
+          },
+          {
+            "ask": 2.3,
+            "bid": 2.12,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.21,
+            "observed_lag_sec": 682969,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-10T15:59:59",
+            "stop_level": 1.575,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 95.0
           }
         ],
         "observed_lag": 918,
-        "observed_lag_sec": 681320,
+        "observed_lag_sec": 682969,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -11077,7 +11743,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 62,
+      "scan_count": 63,
       "strike": 95.0,
       "symbol": "KO",
       "underlying_at_detection": 95.09
@@ -11140,7 +11806,7 @@
         "days_to_earnings": null,
         "delta": 0.394,
         "earnings_in_window": null,
-        "hv": 0.158,
+        "hv": 0.1572,
         "iv": 0.1981,
         "iv_vs_hv": "RICH",
         "open_interest": 4823,
@@ -11654,11 +12320,19 @@
           "reason": "bid/ask too wide",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 1.58,
+          "reason": "bid/ask too wide",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0
         }
       ],
       "iv_at_detection": 0.1851,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.39,
       "lowest_option_pct": -16.27,
       "lowest_underlying": 94.32,
@@ -13031,6 +13705,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 95.0,
           "volume": 568
+        },
+        {
+          "ask": 1.68,
+          "bid": 1.48,
+          "bid_ask_pct": 12.7,
+          "delta": 0.394,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.1981,
+          "mid": 1.58,
+          "observed_lag_sec": 682969,
+          "open_interest": 4823,
+          "option_quote_ts": "2026-12-10T15:49:25",
+          "passed": false,
+          "premium": 1.58,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-10T15:59:59",
+          "theta": -0.0316,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 95.0,
+          "volume": 568
         }
       ],
       "occ_symbol": "KO270115C00097500",
@@ -13066,7 +13762,7 @@
         "highest_underlying_pct": 0.23,
         "initial_stop_level": 1.162,
         "last_entry_evaluation_time": "2026-12-02T15:31:42+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.39,
         "lowest_pct": -16.27,
@@ -13363,10 +14059,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 95.0
+          },
+          {
+            "ask": 1.68,
+            "bid": 1.48,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.58,
+            "observed_lag_sec": 682969,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-10T15:59:59",
+            "stop_level": 1.162,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 95.0
           }
         ],
         "observed_lag": 918,
-        "observed_lag_sec": 681320,
+        "observed_lag_sec": 682969,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -13410,7 +14122,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 62,
+      "scan_count": 63,
       "strike": 97.5,
       "symbol": "KO",
       "underlying_at_detection": 95.09
@@ -13423,12 +14135,12 @@
           "passed": true
         },
         {
-          "detail": "$2.81 in $0.75-$3.00",
+          "detail": "$2.83 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$281 <= $300 (0.94% acct)",
+          "detail": "$284 <= $300 (0.94% acct)",
           "name": "budget",
           "passed": true
         },
@@ -13443,43 +14155,43 @@
           "passed": true
         },
         {
-          "detail": "63 >= 100",
+          "detail": "69 >= 100",
           "name": "volume",
           "passed": false
         },
         {
-          "detail": "5.7% <= 10%",
+          "detail": "5.3% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "1.13%/day <= 3.0%",
+          "detail": "1.11%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 24C 2027-01-15",
-      "current_iv": 0.6893,
-      "current_option_pct": 63.85,
-      "current_premium": 2.81,
+      "current_iv": 0.6729,
+      "current_option_pct": 65.31,
+      "current_premium": 2.835,
       "current_status": "LEFT_FILTER",
-      "current_underlying": 25.55,
-      "current_underlying_pct": 10.61,
+      "current_underlying": 25.66,
+      "current_underlying_pct": 11.08,
       "days_qualified": 3,
       "descriptors": {
-        "bid_ask_pct": 5.7,
-        "break_even": 26.81,
-        "break_even_move_pct": 4.95,
+        "bid_ask_pct": 5.3,
+        "break_even": 26.84,
+        "break_even_move_pct": 4.58,
         "days_to_earnings": null,
-        "delta": 0.669,
+        "delta": 0.677,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6893,
+        "hv": 0.9706,
+        "iv": 0.6729,
         "iv_vs_hv": "CHEAP",
         "open_interest": 6670,
-        "theta": -0.0317,
-        "theta_burden_pct_day": 1.13,
-        "volume": 63
+        "theta": -0.0315,
+        "theta_burden_pct_day": 1.11,
+        "volume": 69
       },
       "dte": 28,
       "entry_premium": 1.7149999999999999,
@@ -13490,8 +14202,8 @@
       "first_detected": "2026-12-16T21:51:51+00:00",
       "highest_option": 2.935,
       "highest_option_pct": 71.14,
-      "highest_underlying": 25.55,
-      "highest_underlying_pct": 10.61,
+      "highest_underlying": 25.66,
+      "highest_underlying_pct": 11.08,
       "history": [
         {
           "dte": 30,
@@ -13628,11 +14340,19 @@
           "reason": "liquidity failure (volume)",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 2.835,
+          "reason": "liquidity failure (volume)",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.7932,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.7149999999999999,
       "lowest_option_pct": 0.0,
       "lowest_underlying": 23.09,
@@ -13640,7 +14360,7 @@
       "mae_option": 0.0,
       "mae_underlying": -0.04,
       "mfe_option": 71.14,
-      "mfe_underlying": 10.61,
+      "mfe_underlying": 11.08,
       "observations": [
         {
           "ask": 1.77,
@@ -14015,18 +14735,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 63
+        },
+        {
+          "ask": 2.91,
+          "bid": 2.76,
+          "bid_ask_pct": 5.3,
+          "delta": 0.677,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6729,
+          "mid": 2.835,
+          "observed_lag_sec": 936,
+          "open_interest": 6670,
+          "option_quote_ts": "2026-12-18T13:21:45",
+          "passed": false,
+          "premium": 2.835,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0315,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 69
         }
       ],
       "occ_symbol": "SMCI270115C00024000",
       "paper_position": {
-        "current_ask": 2.89,
-        "current_bid": 2.73,
+        "current_ask": 2.91,
+        "current_bid": 2.76,
         "current_dte": 28,
-        "current_mid": 2.81,
-        "current_pct": 10.2,
+        "current_mid": 2.835,
+        "current_pct": 11.18,
         "current_stop_level": 1.785,
-        "current_underlying": 25.55,
-        "current_underlying_pct": 3.07,
+        "current_underlying": 25.66,
+        "current_underlying_pct": 3.51,
         "days_held": 2,
         "entry_ask": 2.6,
         "entry_bid": 2.5,
@@ -14044,13 +14786,13 @@
         "feed_health": "DELAYED",
         "feed_mode": "DELAYED",
         "feed_provider": "cboe",
-        "highest_mid": 2.81,
-        "highest_pct": 10.2,
-        "highest_underlying": 25.55,
-        "highest_underlying_pct": 3.07,
+        "highest_mid": 2.835,
+        "highest_pct": 11.18,
+        "highest_underlying": 25.66,
+        "highest_underlying_pct": 3.51,
         "initial_stop_level": 1.785,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 2.55,
         "lowest_pct": 0.0,
@@ -14058,7 +14800,7 @@
         "lowest_underlying_pct": 0.0,
         "mae": 0.0,
         "market_session_state": "REGULAR",
-        "mfe": 10.2,
+        "mfe": 11.18,
         "observations": [
           {
             "ask": 2.6,
@@ -14155,10 +14897,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 25.55
+          },
+          {
+            "ask": 2.91,
+            "bid": 2.76,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.835,
+            "observed_lag_sec": 936,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:12",
+            "stop_level": 1.785,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 25.66
           }
         ],
         "observed_lag": 927,
-        "observed_lag_sec": 956,
+        "observed_lag_sec": 936,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -14170,7 +14928,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:17:35",
-        "quote_ts": "2026-12-18T12:59:23",
+        "quote_ts": "2026-12-18T13:27:12",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -14178,7 +14936,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 1.1,
+      "premium_change": 1.12,
       "research_left_reason": "liquidity failure (volume)",
       "research_status": "LEFT_FILTER",
       "research_status_log": [
@@ -14193,7 +14951,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 17,
+      "scan_count": 18,
       "strike": 24.0,
       "symbol": "SMCI",
       "underlying_at_detection": 23.1
@@ -14206,12 +14964,12 @@
           "passed": true
         },
         {
-          "detail": "$1.19 in $0.75-$3.00",
+          "detail": "$1.16 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$119 <= $300 (0.40% acct)",
+          "detail": "$116 <= $300 (0.39% acct)",
           "name": "budget",
           "passed": true
         },
@@ -14226,43 +14984,43 @@
           "passed": true
         },
         {
-          "detail": "197 >= 100",
+          "detail": "200 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "7.5% <= 10%",
+          "detail": "6.1% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "2.67%/day <= 3.0%",
+          "detail": "2.74%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 24P 2027-01-15",
-      "current_iv": 0.6928,
-      "current_option_pct": 0.0,
-      "current_premium": 1.1949999999999998,
-      "current_status": "NEW",
-      "current_underlying": 25.55,
-      "current_underlying_pct": 0.0,
+      "current_iv": 0.6863,
+      "current_option_pct": -3.35,
+      "current_premium": 1.155,
+      "current_status": "ACTIVE",
+      "current_underlying": 25.66,
+      "current_underlying_pct": 0.43,
       "days_qualified": 1,
       "descriptors": {
-        "bid_ask_pct": 7.5,
-        "break_even": 22.8,
-        "break_even_move_pct": -10.73,
+        "bid_ask_pct": 6.1,
+        "break_even": 22.84,
+        "break_even_move_pct": -10.97,
         "days_to_earnings": null,
-        "delta": -0.332,
+        "delta": -0.324,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6928,
+        "hv": 0.9706,
+        "iv": 0.6863,
         "iv_vs_hv": "CHEAP",
         "open_interest": 7109,
-        "theta": -0.0319,
-        "theta_burden_pct_day": 2.67,
-        "volume": 197
+        "theta": -0.0317,
+        "theta_burden_pct_day": 2.74,
+        "volume": 200
       },
       "dte": 28,
       "entry_premium": 1.1949999999999998,
@@ -14273,8 +15031,8 @@
       "first_detected": "2026-12-18T18:15:19+00:00",
       "highest_option": 1.1949999999999998,
       "highest_option_pct": 0.0,
-      "highest_underlying": 25.55,
-      "highest_underlying_pct": 0.0,
+      "highest_underlying": 25.66,
+      "highest_underlying_pct": 0.43,
       "history": [
         {
           "dte": 28,
@@ -14283,17 +15041,25 @@
           "premium": 1.1949999999999998,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.6863,
+          "premium": 1.155,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.6928,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
-      "lowest_option": 1.1949999999999998,
-      "lowest_option_pct": 0.0,
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
+      "lowest_option": 1.155,
+      "lowest_option_pct": -3.35,
       "lowest_underlying": 25.55,
       "lowest_underlying_pct": 0.0,
-      "mae_option": 0.0,
-      "mae_underlying": -0.0,
+      "mae_option": -3.35,
+      "mae_underlying": -0.43,
       "mfe_option": 0.0,
       "mfe_underlying": -0.0,
       "observations": [
@@ -14318,18 +15084,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 197
+        },
+        {
+          "ask": 1.19,
+          "bid": 1.12,
+          "bid_ask_pct": 6.1,
+          "delta": -0.324,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6863,
+          "mid": 1.155,
+          "observed_lag_sec": 936,
+          "open_interest": 7109,
+          "option_quote_ts": "2026-12-18T13:11:54",
+          "passed": true,
+          "premium": 1.155,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0317,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 200
         }
       ],
       "occ_symbol": "SMCI270115P00024000",
       "paper_position": {
-        "current_ask": 1.24,
-        "current_bid": 1.15,
+        "current_ask": 1.19,
+        "current_bid": 1.12,
         "current_dte": 28,
-        "current_mid": 1.1949999999999998,
-        "current_pct": 0.0,
+        "current_mid": 1.155,
+        "current_pct": -3.35,
         "current_stop_level": 0.8365,
-        "current_underlying": 25.55,
-        "current_underlying_pct": 0.0,
+        "current_underlying": 25.66,
+        "current_underlying_pct": 0.43,
         "days_held": 1,
         "entry_ask": 1.24,
         "entry_bid": 1.15,
@@ -14349,17 +15137,17 @@
         "feed_provider": "cboe",
         "highest_mid": 1.1949999999999998,
         "highest_pct": 0.0,
-        "highest_underlying": 25.55,
-        "highest_underlying_pct": 0.0,
+        "highest_underlying": 25.66,
+        "highest_underlying_pct": 0.43,
         "initial_stop_level": 0.8365,
         "last_entry_evaluation_time": "2026-12-18T18:15:19+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
-        "lowest_mid": 1.1949999999999998,
-        "lowest_pct": 0.0,
+        "lowest_mid": 1.155,
+        "lowest_pct": -3.35,
         "lowest_underlying": 25.55,
         "lowest_underlying_pct": 0.0,
-        "mae": 0.0,
+        "mae": -3.35,
         "market_session_state": "REGULAR",
         "mfe": 0.0,
         "observations": [
@@ -14378,10 +15166,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 25.55
+          },
+          {
+            "ask": 1.19,
+            "bid": 1.12,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.155,
+            "observed_lag_sec": 936,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:12",
+            "stop_level": 0.8365,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 25.66
           }
         ],
         "observed_lag": 956,
-        "observed_lag_sec": 956,
+        "observed_lag_sec": 936,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -14393,7 +15197,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-18T12:59:23",
-        "quote_ts": "2026-12-18T12:59:23",
+        "quote_ts": "2026-12-18T13:27:12",
         "status": "ACTIVE",
         "trading_days_remaining": 6,
         "trailing_active": false,
@@ -14401,7 +15205,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 0.0,
+      "premium_change": -0.04,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -14411,7 +15215,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 1,
+      "scan_count": 2,
       "strike": 24.0,
       "symbol": "SMCI",
       "underlying_at_detection": 25.55
@@ -14424,12 +15228,12 @@
           "passed": true
         },
         {
-          "detail": "$1.92 in $0.75-$3.00",
+          "detail": "$1.93 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$192 <= $300 (0.64% acct)",
+          "detail": "$193 <= $300 (0.64% acct)",
           "name": "budget",
           "passed": true
         },
@@ -14444,43 +15248,43 @@
           "passed": true
         },
         {
-          "detail": "207 >= 100",
+          "detail": "242 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "6.8% <= 10%",
+          "detail": "6.2% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "1.92%/day <= 3.0%",
+          "detail": "1.90%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 25C 2027-01-08",
-      "current_iv": 0.6559,
-      "current_option_pct": 0.0,
-      "current_premium": 1.915,
-      "current_status": "NEW",
-      "current_underlying": 25.55,
-      "current_underlying_pct": 0.0,
+      "current_iv": 0.6401,
+      "current_option_pct": 0.78,
+      "current_premium": 1.9300000000000002,
+      "current_status": "ACTIVE",
+      "current_underlying": 25.66,
+      "current_underlying_pct": 0.43,
       "days_qualified": 1,
       "descriptors": {
-        "bid_ask_pct": 6.8,
-        "break_even": 26.91,
-        "break_even_move_pct": 5.36,
+        "bid_ask_pct": 6.2,
+        "break_even": 26.93,
+        "break_even_move_pct": 4.95,
         "days_to_earnings": null,
-        "delta": 0.592,
+        "delta": 0.601,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6559,
+        "hv": 0.9706,
+        "iv": 0.6401,
         "iv_vs_hv": "CHEAP",
         "open_interest": 1116,
-        "theta": -0.0368,
-        "theta_burden_pct_day": 1.92,
-        "volume": 207
+        "theta": -0.0367,
+        "theta_burden_pct_day": 1.9,
+        "volume": 242
       },
       "dte": 21,
       "entry_premium": 1.915,
@@ -14489,10 +15293,10 @@
       "exited_at": null,
       "expiration": "2027-01-08",
       "first_detected": "2026-12-18T18:15:19+00:00",
-      "highest_option": 1.915,
-      "highest_option_pct": 0.0,
-      "highest_underlying": 25.55,
-      "highest_underlying_pct": 0.0,
+      "highest_option": 1.9300000000000002,
+      "highest_option_pct": 0.78,
+      "highest_underlying": 25.66,
+      "highest_underlying_pct": 0.43,
       "history": [
         {
           "dte": 21,
@@ -14501,19 +15305,27 @@
           "premium": 1.915,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 21,
+          "event": "still",
+          "iv": 0.6401,
+          "premium": 1.9300000000000002,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.6559,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.915,
       "lowest_option_pct": 0.0,
       "lowest_underlying": 25.55,
       "lowest_underlying_pct": 0.0,
       "mae_option": 0.0,
       "mae_underlying": 0.0,
-      "mfe_option": 0.0,
-      "mfe_underlying": 0.0,
+      "mfe_option": 0.78,
+      "mfe_underlying": 0.43,
       "observations": [
         {
           "ask": 1.98,
@@ -14536,18 +15348,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 207
+        },
+        {
+          "ask": 1.99,
+          "bid": 1.87,
+          "bid_ask_pct": 6.2,
+          "delta": 0.601,
+          "dte": 21,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6401,
+          "mid": 1.9300000000000002,
+          "observed_lag_sec": 936,
+          "open_interest": 1116,
+          "option_quote_ts": "2026-12-18T13:16:09",
+          "passed": true,
+          "premium": 1.9300000000000002,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0367,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 242
         }
       ],
       "occ_symbol": "SMCI270108C00025000",
       "paper_position": {
-        "current_ask": 1.98,
-        "current_bid": 1.85,
+        "current_ask": 1.99,
+        "current_bid": 1.87,
         "current_dte": 21,
-        "current_mid": 1.915,
-        "current_pct": 0.0,
+        "current_mid": 1.9300000000000002,
+        "current_pct": 0.78,
         "current_stop_level": 1.3405,
-        "current_underlying": 25.55,
-        "current_underlying_pct": 0.0,
+        "current_underlying": 25.66,
+        "current_underlying_pct": 0.43,
         "days_held": 1,
         "entry_ask": 1.98,
         "entry_bid": 1.85,
@@ -14565,13 +15399,13 @@
         "feed_health": "DELAYED",
         "feed_mode": "DELAYED",
         "feed_provider": "cboe",
-        "highest_mid": 1.915,
-        "highest_pct": 0.0,
-        "highest_underlying": 25.55,
-        "highest_underlying_pct": 0.0,
+        "highest_mid": 1.9300000000000002,
+        "highest_pct": 0.78,
+        "highest_underlying": 25.66,
+        "highest_underlying_pct": 0.43,
         "initial_stop_level": 1.3405,
         "last_entry_evaluation_time": "2026-12-18T18:15:19+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.915,
         "lowest_pct": 0.0,
@@ -14579,7 +15413,7 @@
         "lowest_underlying_pct": 0.0,
         "mae": 0.0,
         "market_session_state": "REGULAR",
-        "mfe": 0.0,
+        "mfe": 0.78,
         "observations": [
           {
             "ask": 1.98,
@@ -14596,10 +15430,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 25.55
+          },
+          {
+            "ask": 1.99,
+            "bid": 1.87,
+            "dte": 21,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.9300000000000002,
+            "observed_lag_sec": 936,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:12",
+            "stop_level": 1.3405,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 25.66
           }
         ],
         "observed_lag": 956,
-        "observed_lag_sec": 956,
+        "observed_lag_sec": 936,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -14611,7 +15461,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-18T12:59:23",
-        "quote_ts": "2026-12-18T12:59:23",
+        "quote_ts": "2026-12-18T13:27:12",
         "status": "ACTIVE",
         "trading_days_remaining": 6,
         "trailing_active": false,
@@ -14619,7 +15469,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 0.0,
+      "premium_change": 0.02,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -14629,7 +15479,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 1,
+      "scan_count": 2,
       "strike": 25.0,
       "symbol": "SMCI",
       "underlying_at_detection": 25.55
@@ -14642,12 +15492,12 @@
           "passed": true
         },
         {
-          "detail": "$2.25 in $0.75-$3.00",
+          "detail": "$2.30 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$224 <= $300 (0.75% acct)",
+          "detail": "$230 <= $300 (0.77% acct)",
           "name": "budget",
           "passed": true
         },
@@ -14662,43 +15512,43 @@
           "passed": true
         },
         {
-          "detail": "1004 >= 100",
+          "detail": "1026 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "4.0% <= 10%",
+          "detail": "1.7% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "1.49%/day <= 3.0%",
+          "detail": "1.46%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 25C 2027-01-15",
-      "current_iv": 0.6852,
-      "current_option_pct": 66.3,
-      "current_premium": 2.245,
+      "current_iv": 0.6838,
+      "current_option_pct": 70.37,
+      "current_premium": 2.3,
       "current_status": "ACTIVE",
-      "current_underlying": 25.55,
-      "current_underlying_pct": 10.61,
+      "current_underlying": 25.66,
+      "current_underlying_pct": 11.08,
       "days_qualified": 3,
       "descriptors": {
-        "bid_ask_pct": 4.0,
-        "break_even": 27.25,
-        "break_even_move_pct": 6.65,
+        "bid_ask_pct": 1.7,
+        "break_even": 27.3,
+        "break_even_move_pct": 6.39,
         "days_to_earnings": null,
-        "delta": 0.59,
+        "delta": 0.598,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6852,
+        "hv": 0.9706,
+        "iv": 0.6838,
         "iv_vs_hv": "CHEAP",
         "open_interest": 4827,
         "theta": -0.0335,
-        "theta_burden_pct_day": 1.49,
-        "volume": 1004
+        "theta_burden_pct_day": 1.46,
+        "volume": 1026
       },
       "dte": 28,
       "entry_premium": 1.35,
@@ -14709,8 +15559,8 @@
       "first_detected": "2026-12-16T21:51:51+00:00",
       "highest_option": 2.3449999999999998,
       "highest_option_pct": 73.7,
-      "highest_underlying": 25.55,
-      "highest_underlying_pct": 10.61,
+      "highest_underlying": 25.66,
+      "highest_underlying_pct": 11.08,
       "history": [
         {
           "dte": 30,
@@ -14847,11 +15697,19 @@
           "premium": 2.245,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.6838,
+          "premium": 2.3,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.7893,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.35,
       "lowest_option_pct": 0.0,
       "lowest_underlying": 23.09,
@@ -14859,7 +15717,7 @@
       "mae_option": 0.0,
       "mae_underlying": -0.04,
       "mfe_option": 73.7,
-      "mfe_underlying": 10.61,
+      "mfe_underlying": 11.08,
       "observations": [
         {
           "ask": 1.38,
@@ -15234,18 +16092,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 1004
+        },
+        {
+          "ask": 2.32,
+          "bid": 2.28,
+          "bid_ask_pct": 1.7,
+          "delta": 0.598,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6838,
+          "mid": 2.3,
+          "observed_lag_sec": 936,
+          "open_interest": 4827,
+          "option_quote_ts": "2026-12-18T13:23:38",
+          "passed": true,
+          "premium": 2.3,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0335,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 1026
         }
       ],
       "occ_symbol": "SMCI270115C00025000",
       "paper_position": {
-        "current_ask": 2.29,
-        "current_bid": 2.2,
+        "current_ask": 2.32,
+        "current_bid": 2.28,
         "current_dte": 28,
-        "current_mid": 2.245,
-        "current_pct": 9.25,
+        "current_mid": 2.3,
+        "current_pct": 11.92,
         "current_stop_level": 1.4385,
-        "current_underlying": 25.55,
-        "current_underlying_pct": 3.07,
+        "current_underlying": 25.66,
+        "current_underlying_pct": 3.51,
         "days_held": 2,
         "entry_ask": 2.11,
         "entry_bid": 2.0,
@@ -15263,13 +16143,13 @@
         "feed_health": "DELAYED",
         "feed_mode": "DELAYED",
         "feed_provider": "cboe",
-        "highest_mid": 2.245,
-        "highest_pct": 9.25,
-        "highest_underlying": 25.55,
-        "highest_underlying_pct": 3.07,
+        "highest_mid": 2.3,
+        "highest_pct": 11.92,
+        "highest_underlying": 25.66,
+        "highest_underlying_pct": 3.51,
         "initial_stop_level": 1.4385,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 2.04,
         "lowest_pct": -0.73,
@@ -15277,7 +16157,7 @@
         "lowest_underlying_pct": 0.0,
         "mae": -0.73,
         "market_session_state": "REGULAR",
-        "mfe": 9.25,
+        "mfe": 11.92,
         "observations": [
           {
             "ask": 2.11,
@@ -15374,10 +16254,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 25.55
+          },
+          {
+            "ask": 2.32,
+            "bid": 2.28,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.3,
+            "observed_lag_sec": 936,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:12",
+            "stop_level": 1.4385,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 25.66
           }
         ],
         "observed_lag": 927,
-        "observed_lag_sec": 956,
+        "observed_lag_sec": 936,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -15389,7 +16285,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:17:35",
-        "quote_ts": "2026-12-18T12:59:23",
+        "quote_ts": "2026-12-18T13:27:12",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -15397,7 +16293,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 0.9,
+      "premium_change": 0.95,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -15407,7 +16303,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 17,
+      "scan_count": 18,
       "strike": 25.0,
       "symbol": "SMCI",
       "underlying_at_detection": 23.1
@@ -15420,12 +16316,12 @@
           "passed": true
         },
         {
-          "detail": "$1.59 in $0.75-$3.00",
+          "detail": "$1.58 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$160 <= $300 (0.53% acct)",
+          "detail": "$158 <= $300 (0.53% acct)",
           "name": "budget",
           "passed": true
         },
@@ -15440,43 +16336,43 @@
           "passed": true
         },
         {
-          "detail": "325 >= 100",
+          "detail": "430 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "4.4% <= 10%",
+          "detail": "3.2% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "2.11%/day <= 3.0%",
+          "detail": "2.14%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 25P 2027-01-15",
-      "current_iv": 0.6764,
-      "current_option_pct": -20.84,
-      "current_premium": 1.595,
+      "current_iv": 0.6843,
+      "current_option_pct": -21.84,
+      "current_premium": 1.5750000000000002,
       "current_status": "ACTIVE",
-      "current_underlying": 25.55,
-      "current_underlying_pct": -3.4,
+      "current_underlying": 25.66,
+      "current_underlying_pct": -2.99,
       "days_qualified": 12,
       "descriptors": {
-        "bid_ask_pct": 4.4,
-        "break_even": 23.41,
-        "break_even_move_pct": -8.38,
+        "bid_ask_pct": 3.2,
+        "break_even": 23.43,
+        "break_even_move_pct": -8.71,
         "days_to_earnings": null,
-        "delta": -0.412,
+        "delta": -0.404,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6764,
+        "hv": 0.9706,
+        "iv": 0.6843,
         "iv_vs_hv": "CHEAP",
         "open_interest": 15603,
         "theta": -0.0337,
-        "theta_burden_pct_day": 2.11,
-        "volume": 325
+        "theta_burden_pct_day": 2.14,
+        "volume": 430
       },
       "dte": 28,
       "entry_premium": 2.0149999999999997,
@@ -15960,16 +16856,24 @@
           "premium": 1.595,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.6843,
+          "premium": 1.5750000000000002,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.7786,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
-      "lowest_option": 1.595,
-      "lowest_option_pct": -20.84,
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
+      "lowest_option": 1.5750000000000002,
+      "lowest_option_pct": -21.84,
       "lowest_underlying": 20.96,
       "lowest_underlying_pct": -20.76,
-      "mae_option": -20.84,
+      "mae_option": -21.84,
       "mae_underlying": -0.0,
       "mfe_option": 123.33,
       "mfe_underlying": 20.76,
@@ -17271,6 +18175,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 325
+        },
+        {
+          "ask": 1.6,
+          "bid": 1.55,
+          "bid_ask_pct": 3.2,
+          "delta": -0.404,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6843,
+          "mid": 1.5750000000000002,
+          "observed_lag_sec": 936,
+          "open_interest": 15603,
+          "option_quote_ts": "2026-12-18T13:26:25",
+          "passed": true,
+          "premium": 1.5750000000000002,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0337,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 430
         }
       ],
       "occ_symbol": "SMCI270115P00025000",
@@ -17498,7 +18424,7 @@
         "trailing_stop_level": 3.58,
         "waiting_reason": null
       },
-      "premium_change": -0.42,
+      "premium_change": -0.44,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -17517,7 +18443,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 59,
+      "scan_count": 60,
       "strike": 25.0,
       "symbol": "SMCI",
       "underlying_at_detection": 26.45
@@ -17535,7 +18461,7 @@
           "passed": true
         },
         {
-          "detail": "$175 <= $300 (0.58% acct)",
+          "detail": "$174 <= $300 (0.58% acct)",
           "name": "budget",
           "passed": true
         },
@@ -17550,43 +18476,43 @@
           "passed": true
         },
         {
-          "detail": "743 >= 100",
+          "detail": "748 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "3.4% <= 10%",
+          "detail": "6.3% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "1.94%/day <= 3.0%",
+          "detail": "1.95%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 26C 2027-01-15",
-      "current_iv": 0.6769,
-      "current_option_pct": 8.02,
-      "current_premium": 1.75,
+      "current_iv": 0.6573,
+      "current_option_pct": 7.72,
+      "current_premium": 1.745,
       "current_status": "ACTIVE",
-      "current_underlying": 25.55,
-      "current_underlying_pct": 3.07,
+      "current_underlying": 25.66,
+      "current_underlying_pct": 3.51,
       "days_qualified": 2,
       "descriptors": {
-        "bid_ask_pct": 3.4,
+        "bid_ask_pct": 6.3,
         "break_even": 27.75,
-        "break_even_move_pct": 8.63,
+        "break_even_move_pct": 8.13,
         "days_to_earnings": null,
-        "delta": 0.507,
+        "delta": 0.516,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6769,
+        "hv": 0.9706,
+        "iv": 0.6573,
         "iv_vs_hv": "CHEAP",
         "open_interest": 2904,
-        "theta": -0.0339,
-        "theta_burden_pct_day": 1.94,
-        "volume": 743
+        "theta": -0.0341,
+        "theta_burden_pct_day": 1.95,
+        "volume": 748
       },
       "dte": 28,
       "entry_premium": 1.62,
@@ -17597,8 +18523,8 @@
       "first_detected": "2026-12-17T18:33:02+00:00",
       "highest_option": 1.875,
       "highest_option_pct": 15.74,
-      "highest_underlying": 25.55,
-      "highest_underlying_pct": 3.07,
+      "highest_underlying": 25.66,
+      "highest_underlying_pct": 3.51,
       "history": [
         {
           "dte": 29,
@@ -17671,11 +18597,19 @@
           "premium": 1.75,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.6573,
+          "premium": 1.745,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.7486,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.585,
       "lowest_option_pct": -2.16,
       "lowest_underlying": 24.63,
@@ -17683,7 +18617,7 @@
       "mae_option": -2.16,
       "mae_underlying": -0.65,
       "mfe_option": 15.74,
-      "mfe_underlying": 3.07,
+      "mfe_underlying": 3.51,
       "observations": [
         {
           "ask": 1.67,
@@ -17882,18 +18816,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 743
+        },
+        {
+          "ask": 1.8,
+          "bid": 1.69,
+          "bid_ask_pct": 6.3,
+          "delta": 0.516,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6573,
+          "mid": 1.745,
+          "observed_lag_sec": 936,
+          "open_interest": 2904,
+          "option_quote_ts": "2026-12-18T13:05:13",
+          "passed": true,
+          "premium": 1.745,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0341,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 748
         }
       ],
       "occ_symbol": "SMCI270115C00026000",
       "paper_position": {
-        "current_ask": 1.78,
-        "current_bid": 1.72,
+        "current_ask": 1.8,
+        "current_bid": 1.69,
         "current_dte": 28,
-        "current_mid": 1.75,
-        "current_pct": 8.02,
+        "current_mid": 1.745,
+        "current_pct": 7.72,
         "current_stop_level": 1.134,
-        "current_underlying": 25.55,
-        "current_underlying_pct": 3.07,
+        "current_underlying": 25.66,
+        "current_underlying_pct": 3.51,
         "days_held": 2,
         "entry_ask": 1.67,
         "entry_bid": 1.57,
@@ -17913,11 +18869,11 @@
         "feed_provider": "cboe",
         "highest_mid": 1.755,
         "highest_pct": 8.33,
-        "highest_underlying": 25.55,
-        "highest_underlying_pct": 3.07,
+        "highest_underlying": 25.66,
+        "highest_underlying_pct": 3.51,
         "initial_stop_level": 1.134,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.585,
         "lowest_pct": -2.16,
@@ -18022,10 +18978,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 25.55
+          },
+          {
+            "ask": 1.8,
+            "bid": 1.69,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.745,
+            "observed_lag_sec": 936,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:12",
+            "stop_level": 1.134,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 25.66
           }
         ],
         "observed_lag": 927,
-        "observed_lag_sec": 956,
+        "observed_lag_sec": 936,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -18037,7 +19009,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:17:35",
-        "quote_ts": "2026-12-18T12:59:23",
+        "quote_ts": "2026-12-18T13:27:12",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -18045,7 +19017,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 0.13,
+      "premium_change": 0.12,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -18055,7 +19027,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 9,
+      "scan_count": 10,
       "strike": 26.0,
       "symbol": "SMCI",
       "underlying_at_detection": 24.79
@@ -18068,12 +19040,12 @@
           "passed": true
         },
         {
-          "detail": "$2.17 in $0.75-$3.00",
+          "detail": "$2.06 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$216 <= $300 (0.72% acct)",
+          "detail": "$206 <= $300 (0.69% acct)",
           "name": "budget",
           "passed": true
         },
@@ -18088,43 +19060,43 @@
           "passed": true
         },
         {
-          "detail": "200 >= 100",
+          "detail": "221 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "12.5% <= 10%",
+          "detail": "3.4% <= 10%",
           "name": "bid_ask",
-          "passed": false
+          "passed": true
         },
         {
-          "detail": "1.58%/day <= 3.0%",
+          "detail": "1.67%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 26P 2027-01-15",
-      "current_iv": 0.6917,
-      "current_option_pct": -19.81,
-      "current_premium": 2.165,
-      "current_status": "LEFT_FILTER",
-      "current_underlying": 25.55,
-      "current_underlying_pct": 3.07,
+      "current_iv": 0.674,
+      "current_option_pct": -23.52,
+      "current_premium": 2.065,
+      "current_status": "ACTIVE",
+      "current_underlying": 25.66,
+      "current_underlying_pct": 3.51,
       "days_qualified": 2,
       "descriptors": {
-        "bid_ask_pct": 12.5,
-        "break_even": 23.84,
-        "break_even_move_pct": -6.69,
+        "bid_ask_pct": 3.4,
+        "break_even": 23.93,
+        "break_even_move_pct": -6.72,
         "days_to_earnings": null,
-        "delta": -0.495,
+        "delta": -0.486,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6917,
+        "hv": 0.9706,
+        "iv": 0.674,
         "iv_vs_hv": "CHEAP",
         "open_interest": 8542,
-        "theta": -0.0341,
-        "theta_burden_pct_day": 1.58,
-        "volume": 200
+        "theta": -0.0344,
+        "theta_burden_pct_day": 1.67,
+        "volume": 221
       },
       "dte": 28,
       "entry_premium": 2.7,
@@ -18135,8 +19107,8 @@
       "first_detected": "2026-12-17T18:53:29+00:00",
       "highest_option": 2.7,
       "highest_option_pct": 0.0,
-      "highest_underlying": 25.55,
-      "highest_underlying_pct": 3.07,
+      "highest_underlying": 25.66,
+      "highest_underlying_pct": 3.51,
       "history": [
         {
           "dte": 29,
@@ -18201,17 +19173,24 @@
           "reason": "bid/ask too wide",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 28,
+          "event": "returned",
+          "premium": 2.065,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.7318,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
-      "lowest_option": 2.165,
-      "lowest_option_pct": -19.81,
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
+      "lowest_option": 2.065,
+      "lowest_option_pct": -23.52,
       "lowest_underlying": 24.63,
       "lowest_underlying_pct": -0.65,
-      "mae_option": -19.81,
-      "mae_underlying": -3.07,
+      "mae_option": -23.52,
+      "mae_underlying": -3.51,
       "mfe_option": 0.0,
       "mfe_underlying": 0.65,
       "observations": [
@@ -18390,18 +19369,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 200
+        },
+        {
+          "ask": 2.1,
+          "bid": 2.03,
+          "bid_ask_pct": 3.4,
+          "delta": -0.486,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.674,
+          "mid": 2.065,
+          "observed_lag_sec": 936,
+          "open_interest": 8542,
+          "option_quote_ts": "2026-12-18T13:13:17",
+          "passed": true,
+          "premium": 2.065,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0344,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 221
         }
       ],
       "occ_symbol": "SMCI270115P00026000",
       "paper_position": {
-        "current_ask": 2.3,
+        "current_ask": 2.1,
         "current_bid": 2.03,
         "current_dte": 28,
-        "current_mid": 2.165,
-        "current_pct": -19.81,
+        "current_mid": 2.065,
+        "current_pct": -23.52,
         "current_stop_level": 1.89,
-        "current_underlying": 25.55,
-        "current_underlying_pct": 3.07,
+        "current_underlying": 25.66,
+        "current_underlying_pct": 3.51,
         "days_held": 2,
         "entry_ask": 2.79,
         "entry_bid": 2.61,
@@ -18421,17 +19422,17 @@
         "feed_provider": "cboe",
         "highest_mid": 2.7,
         "highest_pct": 0.0,
-        "highest_underlying": 25.55,
-        "highest_underlying_pct": 3.07,
+        "highest_underlying": 25.66,
+        "highest_underlying_pct": 3.51,
         "initial_stop_level": 1.89,
         "last_entry_evaluation_time": "2026-12-17T18:53:29+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
-        "lowest_mid": 2.165,
-        "lowest_pct": -19.81,
+        "lowest_mid": 2.065,
+        "lowest_pct": -23.52,
         "lowest_underlying": 24.79,
         "lowest_underlying_pct": 0.0,
-        "mae": -19.81,
+        "mae": -23.52,
         "market_session_state": "REGULAR",
         "mfe": 0.0,
         "observations": [
@@ -18514,10 +19515,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 25.55
+          },
+          {
+            "ask": 2.1,
+            "bid": 2.03,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.065,
+            "observed_lag_sec": 936,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:12",
+            "stop_level": 1.89,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 25.66
           }
         ],
         "observed_lag": 955,
-        "observed_lag_sec": 956,
+        "observed_lag_sec": 936,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -18529,7 +19546,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:37:34",
-        "quote_ts": "2026-12-18T12:59:23",
+        "quote_ts": "2026-12-18T13:27:12",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -18537,9 +19554,9 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": -0.54,
-      "research_left_reason": "bid/ask too wide",
-      "research_status": "LEFT_FILTER",
+      "premium_change": -0.64,
+      "research_left_reason": null,
+      "research_status": "ACTIVE",
       "research_status_log": [
         {
           "status": "NEW",
@@ -18549,10 +19566,14 @@
           "reason": "bid/ask too wide",
           "status": "LEFT_FILTER",
           "ts": "2026-12-18T18:15:19+00:00"
+        },
+        {
+          "status": "RETURNED_TO_FILTER",
+          "ts": "2026-12-18T18:42:48+00:00"
         }
       ],
       "right": "put",
-      "scan_count": 8,
+      "scan_count": 9,
       "strike": 26.0,
       "symbol": "SMCI",
       "underlying_at_detection": 24.79
@@ -18565,12 +19586,12 @@
           "passed": true
         },
         {
-          "detail": "$1.34 in $0.75-$3.00",
+          "detail": "$1.38 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$134 <= $300 (0.45% acct)",
+          "detail": "$138 <= $300 (0.46% acct)",
           "name": "budget",
           "passed": true
         },
@@ -18585,43 +19606,43 @@
           "passed": true
         },
         {
-          "detail": "432 >= 100",
+          "detail": "456 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "6.0% <= 10%",
+          "detail": "2.2% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "2.46%/day <= 3.0%",
+          "detail": "2.43%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "SMCI 27C 2027-01-15",
-      "current_iv": 0.6705,
-      "current_option_pct": 5.93,
-      "current_premium": 1.3399999999999999,
+      "current_iv": 0.6678,
+      "current_option_pct": 8.7,
+      "current_premium": 1.375,
       "current_status": "ACTIVE",
-      "current_underlying": 25.55,
-      "current_underlying_pct": 3.07,
+      "current_underlying": 25.66,
+      "current_underlying_pct": 3.51,
       "days_qualified": 2,
       "descriptors": {
-        "bid_ask_pct": 6.0,
-        "break_even": 28.34,
-        "break_even_move_pct": 10.94,
+        "bid_ask_pct": 2.2,
+        "break_even": 28.38,
+        "break_even_move_pct": 10.58,
         "days_to_earnings": null,
-        "delta": 0.426,
+        "delta": 0.435,
         "earnings_in_window": null,
-        "hv": 0.9697,
-        "iv": 0.6705,
+        "hv": 0.9706,
+        "iv": 0.6678,
         "iv_vs_hv": "CHEAP",
         "open_interest": 5596,
-        "theta": -0.033,
-        "theta_burden_pct_day": 2.46,
-        "volume": 432
+        "theta": -0.0334,
+        "theta_burden_pct_day": 2.43,
+        "volume": 456
       },
       "dte": 28,
       "entry_premium": 1.2650000000000001,
@@ -18632,8 +19653,8 @@
       "first_detected": "2026-12-17T18:33:02+00:00",
       "highest_option": 1.46,
       "highest_option_pct": 15.42,
-      "highest_underlying": 25.55,
-      "highest_underlying_pct": 3.07,
+      "highest_underlying": 25.66,
+      "highest_underlying_pct": 3.51,
       "history": [
         {
           "dte": 29,
@@ -18706,11 +19727,19 @@
           "premium": 1.3399999999999999,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.6678,
+          "premium": 1.375,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66
         }
       ],
       "iv_at_detection": 0.7437,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.255,
       "lowest_option_pct": -0.79,
       "lowest_underlying": 24.63,
@@ -18718,7 +19747,7 @@
       "mae_option": -0.79,
       "mae_underlying": -0.65,
       "mfe_option": 15.42,
-      "mfe_underlying": 3.07,
+      "mfe_underlying": 3.51,
       "observations": [
         {
           "ask": 1.31,
@@ -18917,18 +19946,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 25.55,
           "volume": 432
+        },
+        {
+          "ask": 1.39,
+          "bid": 1.36,
+          "bid_ask_pct": 2.2,
+          "delta": 0.435,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.6678,
+          "mid": 1.375,
+          "observed_lag_sec": 936,
+          "open_interest": 5596,
+          "option_quote_ts": "2026-12-18T13:26:46",
+          "passed": true,
+          "premium": 1.375,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:12",
+          "theta": -0.0334,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 25.66,
+          "volume": 456
         }
       ],
       "occ_symbol": "SMCI270115C00027000",
       "paper_position": {
-        "current_ask": 1.38,
-        "current_bid": 1.3,
+        "current_ask": 1.39,
+        "current_bid": 1.36,
         "current_dte": 28,
-        "current_mid": 1.3399999999999999,
-        "current_pct": 5.93,
+        "current_mid": 1.375,
+        "current_pct": 8.7,
         "current_stop_level": 0.8855,
-        "current_underlying": 25.55,
-        "current_underlying_pct": 3.07,
+        "current_underlying": 25.66,
+        "current_underlying_pct": 3.51,
         "days_held": 2,
         "entry_ask": 1.31,
         "entry_bid": 1.22,
@@ -18948,11 +19999,11 @@
         "feed_provider": "cboe",
         "highest_mid": 1.375,
         "highest_pct": 8.7,
-        "highest_underlying": 25.55,
-        "highest_underlying_pct": 3.07,
+        "highest_underlying": 25.66,
+        "highest_underlying_pct": 3.51,
         "initial_stop_level": 0.8855,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.255,
         "lowest_pct": -0.79,
@@ -19057,10 +20108,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 25.55
+          },
+          {
+            "ask": 1.39,
+            "bid": 1.36,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.375,
+            "observed_lag_sec": 936,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:12",
+            "stop_level": 0.8855,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 25.66
           }
         ],
         "observed_lag": 927,
-        "observed_lag_sec": 956,
+        "observed_lag_sec": 936,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -19072,7 +20139,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:17:35",
-        "quote_ts": "2026-12-18T12:59:23",
+        "quote_ts": "2026-12-18T13:27:12",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -19080,7 +20147,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 0.07,
+      "premium_change": 0.11,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -19090,7 +20157,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 9,
+      "scan_count": 10,
       "strike": 27.0,
       "symbol": "SMCI",
       "underlying_at_detection": 24.79
@@ -19103,12 +20170,12 @@
           "passed": true
         },
         {
-          "detail": "$2.19 in $0.75-$3.00",
+          "detail": "$2.12 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$219 <= $300 (0.73% acct)",
+          "detail": "$212 <= $300 (0.71% acct)",
           "name": "budget",
           "passed": true
         },
@@ -19123,43 +20190,43 @@
           "passed": true
         },
         {
-          "detail": "401 >= 100",
+          "detail": "413 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "3.7% <= 10%",
+          "detail": "5.2% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "1.78%/day <= 3.0%",
+          "detail": "1.83%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "UBER 60C 2027-01-15",
-      "current_iv": 0.3325,
-      "current_option_pct": 35.19,
-      "current_premium": 2.19,
+      "current_iv": 0.3228,
+      "current_option_pct": 30.56,
+      "current_premium": 2.115,
       "current_status": "ACTIVE",
-      "current_underlying": 59.72,
-      "current_underlying_pct": 3.77,
+      "current_underlying": 59.73,
+      "current_underlying_pct": 3.79,
       "days_qualified": 3,
       "descriptors": {
-        "bid_ask_pct": 3.7,
-        "break_even": 62.19,
-        "break_even_move_pct": 4.13,
+        "bid_ask_pct": 5.2,
+        "break_even": 62.12,
+        "break_even_move_pct": 4.0,
         "days_to_earnings": null,
-        "delta": 0.517,
+        "delta": 0.515,
         "earnings_in_window": null,
-        "hv": 0.2944,
-        "iv": 0.3325,
+        "hv": 0.2951,
+        "iv": 0.3228,
         "iv_vs_hv": "FAIR",
         "open_interest": 4190,
-        "theta": -0.0389,
-        "theta_burden_pct_day": 1.78,
-        "volume": 401
+        "theta": -0.0387,
+        "theta_burden_pct_day": 1.83,
+        "volume": 413
       },
       "dte": 28,
       "entry_premium": 1.62,
@@ -19170,8 +20237,8 @@
       "first_detected": "2026-12-16T06:43:23+00:00",
       "highest_option": 2.19,
       "highest_option_pct": 35.19,
-      "highest_underlying": 59.72,
-      "highest_underlying_pct": 3.77,
+      "highest_underlying": 59.73,
+      "highest_underlying_pct": 3.79,
       "history": [
         {
           "dte": 30,
@@ -19348,11 +20415,19 @@
           "premium": 2.19,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.3228,
+          "premium": 2.115,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73
         }
       ],
       "iv_at_detection": 0.3705,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.62,
       "lowest_option_pct": 0.0,
       "lowest_underlying": 57.55,
@@ -19360,7 +20435,7 @@
       "mae_option": 0.0,
       "mae_underlying": 0.0,
       "mfe_option": 35.19,
-      "mfe_underlying": 3.77,
+      "mfe_underlying": 3.79,
       "observations": [
         {
           "ask": 1.67,
@@ -19845,18 +20920,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72,
           "volume": 401
+        },
+        {
+          "ask": 2.17,
+          "bid": 2.06,
+          "bid_ask_pct": 5.2,
+          "delta": 0.515,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.3228,
+          "mid": 2.115,
+          "observed_lag_sec": 919,
+          "open_interest": 4190,
+          "option_quote_ts": "2026-12-18T13:19:12",
+          "passed": true,
+          "premium": 2.115,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:29",
+          "theta": -0.0387,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73,
+          "volume": 413
         }
       ],
       "occ_symbol": "UBER270115C00060000",
       "paper_position": {
-        "current_ask": 2.23,
-        "current_bid": 2.15,
+        "current_ask": 2.17,
+        "current_bid": 2.06,
         "current_dte": 28,
-        "current_mid": 2.19,
-        "current_pct": 0.92,
+        "current_mid": 2.115,
+        "current_pct": -2.53,
         "current_stop_level": 1.519,
-        "current_underlying": 59.72,
-        "current_underlying_pct": 0.5,
+        "current_underlying": 59.73,
+        "current_underlying_pct": 0.52,
         "days_held": 2,
         "entry_ask": 2.2,
         "entry_bid": 2.14,
@@ -19876,11 +20973,11 @@
         "feed_provider": "cboe",
         "highest_mid": 2.19,
         "highest_pct": 0.92,
-        "highest_underlying": 59.72,
-        "highest_underlying_pct": 0.5,
+        "highest_underlying": 59.73,
+        "highest_underlying_pct": 0.52,
         "initial_stop_level": 1.519,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.91,
         "lowest_pct": -11.98,
@@ -19985,10 +21082,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 59.72
+          },
+          {
+            "ask": 2.17,
+            "bid": 2.06,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.115,
+            "observed_lag_sec": 919,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:29",
+            "stop_level": 1.519,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 59.73
           }
         ],
         "observed_lag": 931,
-        "observed_lag_sec": 950,
+        "observed_lag_sec": 919,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -20000,7 +21113,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:17:31",
-        "quote_ts": "2026-12-18T12:59:29",
+        "quote_ts": "2026-12-18T13:27:29",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -20008,7 +21121,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 0.57,
+      "premium_change": 0.5,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -20018,7 +21131,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 22,
+      "scan_count": 23,
       "strike": 60.0,
       "symbol": "UBER",
       "underlying_at_detection": 57.55
@@ -20031,12 +21144,12 @@
           "passed": true
         },
         {
-          "detail": "$2.21 in $0.75-$3.00",
+          "detail": "$2.19 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$221 <= $300 (0.74% acct)",
+          "detail": "$218 <= $300 (0.73% acct)",
           "name": "budget",
           "passed": true
         },
@@ -20051,43 +21164,43 @@
           "passed": true
         },
         {
-          "detail": "356 >= 100",
+          "detail": "562 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "0.9% <= 10%",
+          "detail": "4.1% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "1.79%/day <= 3.0%",
+          "detail": "1.80%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "UBER 60P 2027-01-15",
-      "current_iv": 0.3281,
-      "current_option_pct": -13.16,
-      "current_premium": 2.21,
+      "current_iv": 0.3229,
+      "current_option_pct": -14.15,
+      "current_premium": 2.185,
       "current_status": "ACTIVE",
-      "current_underlying": 59.72,
-      "current_underlying_pct": 0.5,
+      "current_underlying": 59.73,
+      "current_underlying_pct": 0.52,
       "days_qualified": 2,
       "descriptors": {
-        "bid_ask_pct": 0.9,
-        "break_even": 57.79,
-        "break_even_move_pct": -3.23,
+        "bid_ask_pct": 4.1,
+        "break_even": 57.81,
+        "break_even_move_pct": -3.2,
         "days_to_earnings": null,
-        "delta": -0.49,
+        "delta": -0.492,
         "earnings_in_window": null,
-        "hv": 0.2944,
-        "iv": 0.3281,
+        "hv": 0.2951,
+        "iv": 0.3229,
         "iv_vs_hv": "FAIR",
         "open_interest": 22282,
-        "theta": -0.0396,
-        "theta_burden_pct_day": 1.79,
-        "volume": 356
+        "theta": -0.0394,
+        "theta_burden_pct_day": 1.8,
+        "volume": 562
       },
       "dte": 28,
       "entry_premium": 2.545,
@@ -20098,8 +21211,8 @@
       "first_detected": "2026-12-17T18:33:02+00:00",
       "highest_option": 2.84,
       "highest_option_pct": 11.59,
-      "highest_underlying": 59.72,
-      "highest_underlying_pct": 0.5,
+      "highest_underlying": 59.73,
+      "highest_underlying_pct": 0.52,
       "history": [
         {
           "dte": 29,
@@ -20172,17 +21285,25 @@
           "premium": 2.21,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.3229,
+          "premium": 2.185,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73
         }
       ],
       "iv_at_detection": 0.3509,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
-      "lowest_option": 2.21,
-      "lowest_option_pct": -13.16,
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
+      "lowest_option": 2.185,
+      "lowest_option_pct": -14.15,
       "lowest_underlying": 58.79,
       "lowest_underlying_pct": -1.06,
-      "mae_option": -13.16,
-      "mae_underlying": -0.5,
+      "mae_option": -14.15,
+      "mae_underlying": -0.52,
       "mfe_option": 11.59,
       "mfe_underlying": 1.06,
       "observations": [
@@ -20383,18 +21504,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72,
           "volume": 356
+        },
+        {
+          "ask": 2.23,
+          "bid": 2.14,
+          "bid_ask_pct": 4.1,
+          "delta": -0.492,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.3229,
+          "mid": 2.185,
+          "observed_lag_sec": 919,
+          "open_interest": 22282,
+          "option_quote_ts": "2026-12-18T13:22:47",
+          "passed": true,
+          "premium": 2.185,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:29",
+          "theta": -0.0394,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73,
+          "volume": 562
         }
       ],
       "occ_symbol": "UBER270115P00060000",
       "paper_position": {
-        "current_ask": 2.22,
-        "current_bid": 2.2,
+        "current_ask": 2.23,
+        "current_bid": 2.14,
         "current_dte": 28,
-        "current_mid": 2.21,
-        "current_pct": -13.16,
+        "current_mid": 2.185,
+        "current_pct": -14.15,
         "current_stop_level": 1.7815,
-        "current_underlying": 59.72,
-        "current_underlying_pct": 0.5,
+        "current_underlying": 59.73,
+        "current_underlying_pct": 0.52,
         "days_held": 2,
         "entry_ask": 2.59,
         "entry_bid": 2.5,
@@ -20414,17 +21557,17 @@
         "feed_provider": "cboe",
         "highest_mid": 2.84,
         "highest_pct": 11.59,
-        "highest_underlying": 59.72,
-        "highest_underlying_pct": 0.5,
+        "highest_underlying": 59.73,
+        "highest_underlying_pct": 0.52,
         "initial_stop_level": 1.7815,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
-        "lowest_mid": 2.21,
-        "lowest_pct": -13.16,
+        "lowest_mid": 2.185,
+        "lowest_pct": -14.15,
         "lowest_underlying": 58.83,
         "lowest_underlying_pct": -0.99,
-        "mae": -13.16,
+        "mae": -14.15,
         "market_session_state": "REGULAR",
         "mfe": 11.59,
         "observations": [
@@ -20523,10 +21666,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 59.72
+          },
+          {
+            "ask": 2.23,
+            "bid": 2.14,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.185,
+            "observed_lag_sec": 919,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:29",
+            "stop_level": 1.7815,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 59.73
           }
         ],
         "observed_lag": 931,
-        "observed_lag_sec": 950,
+        "observed_lag_sec": 919,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -20538,7 +21697,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:17:31",
-        "quote_ts": "2026-12-18T12:59:29",
+        "quote_ts": "2026-12-18T13:27:29",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -20546,7 +21705,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": -0.33,
+      "premium_change": -0.36,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -20556,7 +21715,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 9,
+      "scan_count": 10,
       "strike": 60.0,
       "symbol": "UBER",
       "underlying_at_detection": 59.42
@@ -20569,12 +21728,12 @@
           "passed": true
         },
         {
-          "detail": "$1.14 in $0.75-$3.00",
+          "detail": "$1.11 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$114 <= $300 (0.38% acct)",
+          "detail": "$111 <= $300 (0.37% acct)",
           "name": "budget",
           "passed": true
         },
@@ -20589,43 +21748,43 @@
           "passed": true
         },
         {
-          "detail": "669 >= 100",
+          "detail": "685 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "2.6% <= 10%",
+          "detail": "3.6% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "3.06%/day <= 3.0%",
+          "detail": "3.10%/day <= 3.0%",
           "name": "theta_burden",
           "passed": false
         }
       ],
       "contract_id": "UBER 62.5C 2027-01-15",
-      "current_iv": 0.3202,
-      "current_option_pct": -4.22,
-      "current_premium": 1.135,
+      "current_iv": 0.3172,
+      "current_option_pct": -6.33,
+      "current_premium": 1.1099999999999999,
       "current_status": "LEFT_FILTER",
-      "current_underlying": 59.72,
-      "current_underlying_pct": 0.5,
+      "current_underlying": 59.73,
+      "current_underlying_pct": 0.52,
       "days_qualified": 2,
       "descriptors": {
-        "bid_ask_pct": 2.6,
-        "break_even": 63.63,
-        "break_even_move_pct": 6.55,
+        "bid_ask_pct": 3.6,
+        "break_even": 63.61,
+        "break_even_move_pct": 6.5,
         "days_to_earnings": null,
-        "delta": 0.339,
+        "delta": 0.337,
         "earnings_in_window": null,
-        "hv": 0.2944,
-        "iv": 0.3202,
+        "hv": 0.2951,
+        "iv": 0.3172,
         "iv_vs_hv": "FAIR",
         "open_interest": 2866,
-        "theta": -0.0347,
-        "theta_burden_pct_day": 3.06,
-        "volume": 669
+        "theta": -0.0344,
+        "theta_burden_pct_day": 3.1,
+        "volume": 685
       },
       "dte": 28,
       "entry_premium": 1.185,
@@ -20636,8 +21795,8 @@
       "first_detected": "2026-12-17T18:33:02+00:00",
       "highest_option": 1.185,
       "highest_option_pct": 0.0,
-      "highest_underlying": 59.72,
-      "highest_underlying_pct": 0.5,
+      "highest_underlying": 59.73,
+      "highest_underlying_pct": 0.52,
       "history": [
         {
           "dte": 29,
@@ -20710,11 +21869,19 @@
           "reason": "theta burden too high",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 1.1099999999999999,
+          "reason": "theta burden too high",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73
         }
       ],
       "iv_at_detection": 0.3428,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.0,
       "lowest_option_pct": -15.61,
       "lowest_underlying": 58.79,
@@ -20722,7 +21889,7 @@
       "mae_option": -15.61,
       "mae_underlying": -1.06,
       "mfe_option": 0.0,
-      "mfe_underlying": 0.5,
+      "mfe_underlying": 0.52,
       "observations": [
         {
           "ask": 1.22,
@@ -20921,18 +22088,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72,
           "volume": 669
+        },
+        {
+          "ask": 1.13,
+          "bid": 1.09,
+          "bid_ask_pct": 3.6,
+          "delta": 0.337,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.3172,
+          "mid": 1.1099999999999999,
+          "observed_lag_sec": 919,
+          "open_interest": 2866,
+          "option_quote_ts": "2026-12-18T13:17:54",
+          "passed": false,
+          "premium": 1.1099999999999999,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:29",
+          "theta": -0.0344,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73,
+          "volume": 685
         }
       ],
       "occ_symbol": "UBER270115C00062500",
       "paper_position": {
-        "current_ask": 1.15,
-        "current_bid": 1.12,
+        "current_ask": 1.13,
+        "current_bid": 1.09,
         "current_dte": 28,
-        "current_mid": 1.135,
-        "current_pct": -4.22,
+        "current_mid": 1.1099999999999999,
+        "current_pct": -6.33,
         "current_stop_level": 0.8295,
-        "current_underlying": 59.72,
-        "current_underlying_pct": 0.5,
+        "current_underlying": 59.73,
+        "current_underlying_pct": 0.52,
         "days_held": 2,
         "entry_ask": 1.22,
         "entry_bid": 1.15,
@@ -20952,11 +22141,11 @@
         "feed_provider": "cboe",
         "highest_mid": 1.185,
         "highest_pct": 0.0,
-        "highest_underlying": 59.72,
-        "highest_underlying_pct": 0.5,
+        "highest_underlying": 59.73,
+        "highest_underlying_pct": 0.52,
         "initial_stop_level": 0.8295,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.025,
         "lowest_pct": -13.5,
@@ -21061,10 +22250,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 59.72
+          },
+          {
+            "ask": 1.13,
+            "bid": 1.09,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.1099999999999999,
+            "observed_lag_sec": 919,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:29",
+            "stop_level": 0.8295,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 59.73
           }
         ],
         "observed_lag": 931,
-        "observed_lag_sec": 950,
+        "observed_lag_sec": 919,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -21076,7 +22281,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-17T13:17:31",
-        "quote_ts": "2026-12-18T12:59:29",
+        "quote_ts": "2026-12-18T13:27:29",
         "status": "ACTIVE",
         "trading_days_remaining": 5,
         "trailing_active": false,
@@ -21084,7 +22289,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": -0.05,
+      "premium_change": -0.08,
       "research_left_reason": "theta burden too high",
       "research_status": "LEFT_FILTER",
       "research_status_log": [
@@ -21099,7 +22304,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 9,
+      "scan_count": 10,
       "strike": 62.5,
       "symbol": "UBER",
       "underlying_at_detection": 59.42
@@ -21112,12 +22317,12 @@
           "passed": true
         },
         {
-          "detail": "$3.70 in $0.75-$3.00",
+          "detail": "$3.73 in $0.75-$3.00",
           "name": "premium",
           "passed": false
         },
         {
-          "detail": "$370 <= $300 (1.23% acct)",
+          "detail": "$372 <= $300 (1.24% acct)",
           "name": "budget",
           "passed": false
         },
@@ -21132,43 +22337,43 @@
           "passed": true
         },
         {
-          "detail": "21 >= 100",
+          "detail": "22 >= 100",
           "name": "volume",
           "passed": false
         },
         {
-          "detail": "5.4% <= 10%",
+          "detail": "6.7% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "0.97%/day <= 3.0%",
+          "detail": "0.95%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "UBER 62.5P 2027-01-15",
-      "current_iv": 0.3203,
-      "current_option_pct": 68.56,
-      "current_premium": 3.7,
+      "current_iv": 0.3225,
+      "current_option_pct": 69.7,
+      "current_premium": 3.725,
       "current_status": "LEFT_FILTER",
-      "current_underlying": 59.72,
-      "current_underlying_pct": -6.72,
+      "current_underlying": 59.73,
+      "current_underlying_pct": -6.7,
       "days_qualified": 12,
       "descriptors": {
-        "bid_ask_pct": 5.4,
-        "break_even": 58.8,
-        "break_even_move_pct": -1.54,
+        "bid_ask_pct": 6.7,
+        "break_even": 58.77,
+        "break_even_move_pct": -1.59,
         "days_to_earnings": null,
-        "delta": -0.672,
+        "delta": -0.675,
         "earnings_in_window": null,
-        "hv": 0.2944,
-        "iv": 0.3203,
+        "hv": 0.2951,
+        "iv": 0.3225,
         "iv_vs_hv": "FAIR",
         "open_interest": 10070,
-        "theta": -0.0358,
-        "theta_burden_pct_day": 0.97,
-        "volume": 21
+        "theta": -0.0355,
+        "theta_burden_pct_day": 0.95,
+        "volume": 22
       },
       "dte": 28,
       "entry_premium": 2.1950000000000003,
@@ -21661,11 +22866,19 @@
           "reason": "premium >$3.00",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 3.725,
+          "reason": "premium >$3.00",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73
         }
       ],
       "iv_at_detection": 0.3506,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.81,
       "lowest_option_pct": -17.54,
       "lowest_underlying": 57.55,
@@ -22994,18 +24207,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72,
           "volume": 21
+        },
+        {
+          "ask": 3.85,
+          "bid": 3.6,
+          "bid_ask_pct": 6.7,
+          "delta": -0.675,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.3225,
+          "mid": 3.725,
+          "observed_lag_sec": 919,
+          "open_interest": 10070,
+          "option_quote_ts": "2026-12-18T13:20:40",
+          "passed": false,
+          "premium": 3.725,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:29",
+          "theta": -0.0355,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73,
+          "volume": 22
         }
       ],
       "occ_symbol": "UBER270115P00062500",
       "paper_position": {
-        "current_ask": 3.8,
+        "current_ask": 3.85,
         "current_bid": 3.6,
         "current_dte": 28,
-        "current_mid": 3.7,
-        "current_pct": 68.56,
+        "current_mid": 3.725,
+        "current_pct": 69.7,
         "current_stop_level": 3.58,
-        "current_underlying": 59.72,
-        "current_underlying_pct": -6.72,
+        "current_underlying": 59.73,
+        "current_underlying_pct": -6.7,
         "days_held": 4,
         "entry_ask": 2.22,
         "entry_bid": 2.17,
@@ -23029,7 +24264,7 @@
         "highest_underlying_pct": 1.81,
         "initial_stop_level": 1.5365,
         "last_entry_evaluation_time": "2026-12-03T15:59:21+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 1.81,
         "lowest_pct": -17.54,
@@ -23294,10 +24529,26 @@
             "trailing_active": true,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 59.72
+          },
+          {
+            "ask": 3.85,
+            "bid": 3.6,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 3.725,
+            "observed_lag_sec": 919,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:29",
+            "stop_level": 3.58,
+            "trailing_active": true,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 59.73
           }
         ],
         "observed_lag": 957,
-        "observed_lag_sec": 950,
+        "observed_lag_sec": 919,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -23309,7 +24560,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-03T10:43:24",
-        "quote_ts": "2026-12-18T12:59:29",
+        "quote_ts": "2026-12-18T13:27:29",
         "status": "TRAILING_ACTIVE",
         "trading_days_remaining": 3,
         "trailing_active": true,
@@ -23317,7 +24568,7 @@
         "trailing_stop_level": 3.58,
         "waiting_reason": null
       },
-      "premium_change": 1.5,
+      "premium_change": 1.53,
       "research_left_reason": "premium >$3.00",
       "research_status": "LEFT_FILTER",
       "research_status_log": [
@@ -23332,7 +24583,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 60,
+      "scan_count": 61,
       "strike": 62.5,
       "symbol": "UBER",
       "underlying_at_detection": 64.02
@@ -23345,12 +24596,12 @@
           "passed": true
         },
         {
-          "detail": "$5.62 in $0.75-$3.00",
+          "detail": "$5.67 in $0.75-$3.00",
           "name": "premium",
           "passed": false
         },
         {
-          "detail": "$562 <= $300 (1.88% acct)",
+          "detail": "$568 <= $300 (1.89% acct)",
           "name": "budget",
           "passed": false
         },
@@ -23375,32 +24626,32 @@
           "passed": true
         },
         {
-          "detail": "0.48%/day <= 3.0%",
+          "detail": "0.47%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "UBER 65P 2027-01-15",
-      "current_iv": 0.3165,
-      "current_option_pct": 96.68,
-      "current_premium": 5.625,
+      "current_iv": 0.3246,
+      "current_option_pct": 98.43,
+      "current_premium": 5.675,
       "current_status": "LEFT_FILTER",
-      "current_underlying": 59.72,
-      "current_underlying_pct": -8.17,
+      "current_underlying": 59.73,
+      "current_underlying_pct": -8.15,
       "days_qualified": 12,
       "descriptors": {
         "bid_ask_pct": 4.4,
-        "break_even": 59.38,
-        "break_even_move_pct": -0.58,
+        "break_even": 59.33,
+        "break_even_move_pct": -0.67,
         "days_to_earnings": null,
-        "delta": -0.824,
+        "delta": -0.827,
         "earnings_in_window": null,
-        "hv": 0.2944,
-        "iv": 0.3165,
+        "hv": 0.2951,
+        "iv": 0.3246,
         "iv_vs_hv": "FAIR",
         "open_interest": 16831,
-        "theta": -0.027,
-        "theta_burden_pct_day": 0.48,
+        "theta": -0.0267,
+        "theta_burden_pct_day": 0.47,
         "volume": 797
       },
       "dte": 28,
@@ -23862,11 +25113,19 @@
           "reason": "premium >$3.00",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 5.675,
+          "reason": "premium >$3.00",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73
         }
       ],
       "iv_at_detection": 0.3436,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 2.8200000000000003,
       "lowest_option_pct": -1.4,
       "lowest_underlying": 57.55,
@@ -25107,18 +26366,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 59.72,
           "volume": 797
+        },
+        {
+          "ask": 5.8,
+          "bid": 5.55,
+          "bid_ask_pct": 4.4,
+          "delta": -0.827,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.3246,
+          "mid": 5.675,
+          "observed_lag_sec": 919,
+          "open_interest": 16831,
+          "option_quote_ts": "2026-12-18T12:28:05",
+          "passed": false,
+          "premium": 5.675,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:29",
+          "theta": -0.0267,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 59.73,
+          "volume": 797
         }
       ],
       "occ_symbol": "UBER270115P00065000",
       "paper_position": {
-        "current_ask": 5.75,
-        "current_bid": 5.5,
+        "current_ask": 5.8,
+        "current_bid": 5.55,
         "current_dte": 28,
-        "current_mid": 5.625,
-        "current_pct": 96.68,
+        "current_mid": 5.675,
+        "current_pct": 98.43,
         "current_stop_level": 5.16,
-        "current_underlying": 59.72,
-        "current_underlying_pct": -8.17,
+        "current_underlying": 59.73,
+        "current_underlying_pct": -8.15,
         "days_held": 4,
         "entry_ask": 2.9,
         "entry_bid": 2.82,
@@ -25142,7 +26423,7 @@
         "highest_underlying_pct": 0.23,
         "initial_stop_level": 2.002,
         "last_entry_evaluation_time": "2026-12-03T18:39:44+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 2.8200000000000003,
         "lowest_pct": -1.4,
@@ -25343,10 +26624,26 @@
             "trailing_active": true,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 59.72
+          },
+          {
+            "ask": 5.8,
+            "bid": 5.55,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 5.675,
+            "observed_lag_sec": 919,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:29",
+            "stop_level": 5.16,
+            "trailing_active": true,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 59.73
           }
         ],
         "observed_lag": 910,
-        "observed_lag_sec": 950,
+        "observed_lag_sec": 919,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -25358,7 +26655,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-03T13:24:34",
-        "quote_ts": "2026-12-18T12:59:29",
+        "quote_ts": "2026-12-18T13:27:29",
         "status": "TRAILING_ACTIVE",
         "trading_days_remaining": 3,
         "trailing_active": true,
@@ -25366,7 +26663,7 @@
         "trailing_stop_level": 5.16,
         "waiting_reason": null
       },
-      "premium_change": 2.77,
+      "premium_change": 2.81,
       "research_left_reason": "premium >$3.00",
       "research_status": "LEFT_FILTER",
       "research_status_log": [
@@ -25381,7 +26678,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 56,
+      "scan_count": 57,
       "strike": 65.0,
       "symbol": "UBER",
       "underlying_at_detection": 65.03
@@ -25394,12 +26691,12 @@
           "passed": true
         },
         {
-          "detail": "$1.98 in $0.75-$3.00",
+          "detail": "$2.01 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$198 <= $300 (0.66% acct)",
+          "detail": "$201 <= $300 (0.67% acct)",
           "name": "budget",
           "passed": true
         },
@@ -25414,43 +26711,43 @@
           "passed": true
         },
         {
-          "detail": "766 >= 100",
+          "detail": "785 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "2.5% <= 10%",
+          "detail": "1.5% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "2.63%/day <= 3.0%",
+          "detail": "2.59%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "WMT 120P 2027-01-15",
-      "current_iv": 0.226,
-      "current_option_pct": 70.26,
-      "current_premium": 1.975,
+      "current_iv": 0.2226,
+      "current_option_pct": 73.71,
+      "current_premium": 2.0149999999999997,
       "current_status": "ACTIVE",
-      "current_underlying": 122.04,
-      "current_underlying_pct": -4.8,
+      "current_underlying": 121.81,
+      "current_underlying_pct": -4.98,
       "days_qualified": 13,
       "descriptors": {
-        "bid_ask_pct": 2.5,
-        "break_even": 118.03,
-        "break_even_move_pct": -3.29,
+        "bid_ask_pct": 1.5,
+        "break_even": 117.98,
+        "break_even_move_pct": -3.14,
         "days_to_earnings": null,
-        "delta": -0.366,
+        "delta": -0.377,
         "earnings_in_window": null,
-        "hv": 0.179,
-        "iv": 0.226,
-        "iv_vs_hv": "RICH",
+        "hv": 0.1782,
+        "iv": 0.2226,
+        "iv_vs_hv": "FAIR",
         "open_interest": 14480,
-        "theta": -0.052,
-        "theta_burden_pct_day": 2.63,
-        "volume": 766
+        "theta": -0.0522,
+        "theta_burden_pct_day": 2.59,
+        "volume": 785
       },
       "dte": 28,
       "entry_premium": 1.1600000000000001,
@@ -25956,11 +27253,19 @@
           "premium": 1.975,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 122.04
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.2226,
+          "premium": 2.0149999999999997,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 121.81
         }
       ],
       "iv_at_detection": 0.2391,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 1.15,
       "lowest_option_pct": -0.86,
       "lowest_underlying": 119.24,
@@ -27333,6 +28638,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 122.04,
           "volume": 766
+        },
+        {
+          "ask": 2.03,
+          "bid": 2.0,
+          "bid_ask_pct": 1.5,
+          "delta": -0.377,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.2226,
+          "mid": 2.0149999999999997,
+          "observed_lag_sec": 915,
+          "open_interest": 14480,
+          "option_quote_ts": "2026-12-18T13:24:14",
+          "passed": true,
+          "premium": 2.0149999999999997,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:33",
+          "theta": -0.0522,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 121.81,
+          "volume": 785
         }
       ],
       "occ_symbol": "WMT270115P00120000",
@@ -27688,7 +29015,7 @@
         "trailing_stop_level": 2.72,
         "waiting_reason": null
       },
-      "premium_change": 0.81,
+      "premium_change": 0.85,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -27725,7 +29052,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 62,
+      "scan_count": 63,
       "strike": 120.0,
       "symbol": "WMT",
       "underlying_at_detection": 128.19
@@ -27738,12 +29065,12 @@
           "passed": true
         },
         {
-          "detail": "$1.85 in $0.75-$3.00",
+          "detail": "$1.78 in $0.75-$3.00",
           "name": "premium",
           "passed": true
         },
         {
-          "detail": "$186 <= $300 (0.62% acct)",
+          "detail": "$178 <= $300 (0.59% acct)",
           "name": "budget",
           "passed": true
         },
@@ -27758,43 +29085,43 @@
           "passed": true
         },
         {
-          "detail": "1998 >= 100",
+          "detail": "2005 >= 100",
           "name": "volume",
           "passed": true
         },
         {
-          "detail": "2.7% <= 10%",
+          "detail": "2.2% <= 10%",
           "name": "bid_ask",
           "passed": true
         },
         {
-          "detail": "2.68%/day <= 3.0%",
+          "detail": "2.76%/day <= 3.0%",
           "name": "theta_burden",
           "passed": true
         }
       ],
       "contract_id": "WMT 125C 2027-01-15",
-      "current_iv": 0.2146,
-      "current_option_pct": 0.0,
-      "current_premium": 1.855,
-      "current_status": "NEW",
-      "current_underlying": 122.04,
-      "current_underlying_pct": 0.0,
+      "current_iv": 0.2158,
+      "current_option_pct": -4.04,
+      "current_premium": 1.78,
+      "current_status": "ACTIVE",
+      "current_underlying": 121.81,
+      "current_underlying_pct": -0.19,
       "days_qualified": 1,
       "descriptors": {
-        "bid_ask_pct": 2.7,
-        "break_even": 126.86,
-        "break_even_move_pct": 3.95,
+        "bid_ask_pct": 2.2,
+        "break_even": 126.78,
+        "break_even_move_pct": 4.08,
         "days_to_earnings": null,
-        "delta": 0.381,
+        "delta": 0.368,
         "earnings_in_window": null,
-        "hv": 0.179,
-        "iv": 0.2146,
+        "hv": 0.1782,
+        "iv": 0.2158,
         "iv_vs_hv": "FAIR",
         "open_interest": 15632,
-        "theta": -0.0498,
-        "theta_burden_pct_day": 2.68,
-        "volume": 1998
+        "theta": -0.0491,
+        "theta_burden_pct_day": 2.76,
+        "volume": 2005
       },
       "dte": 28,
       "entry_premium": 1.855,
@@ -27815,17 +29142,25 @@
           "premium": 1.855,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 122.04
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.2158,
+          "premium": 1.78,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 121.81
         }
       ],
       "iv_at_detection": 0.2146,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
-      "lowest_option": 1.855,
-      "lowest_option_pct": 0.0,
-      "lowest_underlying": 122.04,
-      "lowest_underlying_pct": 0.0,
-      "mae_option": 0.0,
-      "mae_underlying": 0.0,
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
+      "lowest_option": 1.78,
+      "lowest_option_pct": -4.04,
+      "lowest_underlying": 121.81,
+      "lowest_underlying_pct": -0.19,
+      "mae_option": -4.04,
+      "mae_underlying": -0.19,
       "mfe_option": 0.0,
       "mfe_underlying": 0.0,
       "observations": [
@@ -27850,18 +29185,40 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 122.04,
           "volume": 1998
+        },
+        {
+          "ask": 1.8,
+          "bid": 1.76,
+          "bid_ask_pct": 2.2,
+          "delta": 0.368,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.2158,
+          "mid": 1.78,
+          "observed_lag_sec": 915,
+          "open_interest": 15632,
+          "option_quote_ts": "2026-12-18T13:20:11",
+          "passed": true,
+          "premium": 1.78,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-18T13:27:33",
+          "theta": -0.0491,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 121.81,
+          "volume": 2005
         }
       ],
       "occ_symbol": "WMT270115C00125000",
       "paper_position": {
-        "current_ask": 1.88,
-        "current_bid": 1.83,
+        "current_ask": 1.8,
+        "current_bid": 1.76,
         "current_dte": 28,
-        "current_mid": 1.855,
-        "current_pct": 0.0,
+        "current_mid": 1.78,
+        "current_pct": -4.04,
         "current_stop_level": 1.2985,
-        "current_underlying": 122.04,
-        "current_underlying_pct": 0.0,
+        "current_underlying": 121.81,
+        "current_underlying_pct": -0.19,
         "days_held": 1,
         "entry_ask": 1.88,
         "entry_bid": 1.83,
@@ -27885,13 +29242,13 @@
         "highest_underlying_pct": 0.0,
         "initial_stop_level": 1.2985,
         "last_entry_evaluation_time": "2026-12-18T18:15:19+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
-        "lowest_mid": 1.855,
-        "lowest_pct": 0.0,
-        "lowest_underlying": 122.04,
-        "lowest_underlying_pct": 0.0,
-        "mae": 0.0,
+        "lowest_mid": 1.78,
+        "lowest_pct": -4.04,
+        "lowest_underlying": 121.81,
+        "lowest_underlying_pct": -0.19,
+        "mae": -4.04,
         "market_session_state": "REGULAR",
         "mfe": 0.0,
         "observations": [
@@ -27910,10 +29267,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 122.04
+          },
+          {
+            "ask": 1.8,
+            "bid": 1.76,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 1.78,
+            "observed_lag_sec": 915,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-18T13:27:33",
+            "stop_level": 1.2985,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 121.81
           }
         ],
         "observed_lag": 948,
-        "observed_lag_sec": 948,
+        "observed_lag_sec": 915,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -27925,7 +29298,7 @@
         },
         "policy_version": "paper-policy.v1",
         "provider_quote_timestamp": "2026-12-18T12:59:31",
-        "quote_ts": "2026-12-18T12:59:31",
+        "quote_ts": "2026-12-18T13:27:33",
         "status": "ACTIVE",
         "trading_days_remaining": 6,
         "trailing_active": false,
@@ -27933,7 +29306,7 @@
         "trailing_stop_level": null,
         "waiting_reason": null
       },
-      "premium_change": 0.0,
+      "premium_change": -0.07,
       "research_left_reason": null,
       "research_status": "ACTIVE",
       "research_status_log": [
@@ -27943,7 +29316,7 @@
         }
       ],
       "right": "call",
-      "scan_count": 1,
+      "scan_count": 2,
       "strike": 125.0,
       "symbol": "WMT",
       "underlying_at_detection": 122.04
@@ -28089,11 +29462,19 @@
           "reason": "theta burden too high",
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 150.37
+        },
+        {
+          "dte": 28,
+          "event": "left_filter",
+          "premium": 2.18,
+          "reason": "theta burden too high",
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 150.37
         }
       ],
       "iv_at_detection": 0.2676,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 2.145,
       "lowest_option_pct": -8.14,
       "lowest_underlying": 149.61,
@@ -28278,6 +29659,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 150.37,
           "volume": 392
+        },
+        {
+          "ask": 2.2,
+          "bid": 2.16,
+          "bid_ask_pct": 1.8,
+          "delta": -0.296,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.2683,
+          "mid": 2.18,
+          "observed_lag_sec": 78169,
+          "open_interest": 5095,
+          "option_quote_ts": "2026-12-17T15:32:14",
+          "passed": false,
+          "premium": 2.18,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-17T15:59:59",
+          "theta": -0.0675,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 150.37,
+          "volume": 392
         }
       ],
       "occ_symbol": "XOM270115P00145000",
@@ -28313,7 +29716,7 @@
         "highest_underlying_pct": 0.51,
         "initial_stop_level": 1.6345,
         "last_entry_evaluation_time": "2026-12-17T18:53:29+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 2.145,
         "lowest_pct": -8.14,
@@ -28402,10 +29805,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 150.37
+          },
+          {
+            "ask": 2.2,
+            "bid": 2.16,
+            "dte": 28,
+            "in_filter": false,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.18,
+            "observed_lag_sec": 78169,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-17T15:59:59",
+            "stop_level": 1.6345,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 150.37
           }
         ],
         "observed_lag": 974,
-        "observed_lag_sec": 76520,
+        "observed_lag_sec": 78169,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -28440,7 +29859,7 @@
         }
       ],
       "right": "put",
-      "scan_count": 8,
+      "scan_count": 9,
       "strike": 145.0,
       "symbol": "XOM",
       "underlying_at_detection": 149.61
@@ -28594,11 +30013,19 @@
           "premium": 2.475,
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 150.37
+        },
+        {
+          "dte": 28,
+          "event": "still",
+          "iv": 0.2486,
+          "premium": 2.475,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 150.37
         }
       ],
       "iv_at_detection": 0.2498,
-      "last_seen": "2026-12-18T18:15:19+00:00",
-      "last_updated": "2026-12-18T18:15:19+00:00",
+      "last_seen": "2026-12-18T18:42:48+00:00",
+      "last_updated": "2026-12-18T18:42:48+00:00",
       "lowest_option": 2.31,
       "lowest_option_pct": -5.33,
       "lowest_underlying": 149.61,
@@ -28805,6 +30232,28 @@
           "ts": "2026-12-18T18:15:19+00:00",
           "underlying": 150.37,
           "volume": 936
+        },
+        {
+          "ask": 2.5,
+          "bid": 2.45,
+          "bid_ask_pct": 2.0,
+          "delta": 0.36,
+          "dte": 28,
+          "ingestion_ts": "2026-12-18T18:42:48+00:00",
+          "iv": 0.2486,
+          "mid": 2.475,
+          "observed_lag_sec": 78169,
+          "open_interest": 3425,
+          "option_quote_ts": "2026-12-17T15:58:55",
+          "passed": true,
+          "premium": 2.475,
+          "provider": "cboe",
+          "provider_mode": "DELAYED",
+          "provider_quote_ts": "2026-12-17T15:59:59",
+          "theta": -0.0672,
+          "ts": "2026-12-18T18:42:48+00:00",
+          "underlying": 150.37,
+          "volume": 936
         }
       ],
       "occ_symbol": "XOM270115C00155000",
@@ -28840,7 +30289,7 @@
         "highest_underlying_pct": 0.27,
         "initial_stop_level": 1.708,
         "last_entry_evaluation_time": "2026-12-17T18:33:02+00:00",
-        "last_update_ts": "2026-12-18T18:15:19+00:00",
+        "last_update_ts": "2026-12-18T18:42:48+00:00",
         "latest_qualification_state": "QUALIFIES",
         "lowest_mid": 2.31,
         "lowest_pct": -5.33,
@@ -28945,10 +30394,26 @@
             "trailing_active": false,
             "ts": "2026-12-18T18:15:19+00:00",
             "underlying": 150.37
+          },
+          {
+            "ask": 2.5,
+            "bid": 2.45,
+            "dte": 28,
+            "in_filter": true,
+            "ingestion_ts": "2026-12-18T18:42:48+00:00",
+            "mid": 2.475,
+            "observed_lag_sec": 78169,
+            "provider": "cboe",
+            "provider_mode": "DELAYED",
+            "provider_quote_ts": "2026-12-17T15:59:59",
+            "stop_level": 1.708,
+            "trailing_active": false,
+            "ts": "2026-12-18T18:42:48+00:00",
+            "underlying": 150.37
           }
         ],
         "observed_lag": 950,
-        "observed_lag_sec": 76520,
+        "observed_lag_sec": 78169,
         "params": {
           "dte_stop": 14,
           "entry_price": "mid",
@@ -28978,48 +30443,38 @@
         }
       ],
       "right": "call",
-      "scan_count": 9,
+      "scan_count": 10,
       "strike": 155.0,
       "symbol": "XOM",
       "underlying_at_detection": 149.97
     }
   },
   "diff": {
-    "exited": [
-      "HIMS 12P 2027-01-15",
-      "SMCI 23P 2027-01-15",
-      "SMCI 28C 2027-01-15",
-      "UBER 57.5P 2027-01-15",
-      "WMT 125P 2027-01-15"
-    ],
-    "left_filter": [
-      "HIMS 12P 2027-01-15",
-      "SMCI 23P 2027-01-15",
-      "SMCI 24C 2027-01-15",
-      "SMCI 26P 2027-01-15",
-      "SMCI 28C 2027-01-15"
-    ],
-    "new": [
-      "SMCI 25C 2027-01-08"
-    ],
+    "exited": [],
+    "left_filter": [],
+    "new": [],
     "reentered": [
-      "WMT 125C 2027-01-15",
-      "SMCI 24P 2027-01-15"
+      "HIMS 13C 2027-01-15",
+      "HIMS 14P 2027-01-15"
     ],
     "returned": [
-      "WMT 120P 2027-01-15"
+      "SMCI 26P 2027-01-15"
     ],
     "still": [
       "KO 92.5P 2027-01-15",
       "KO 95C 2027-01-15",
       "KO 95P 2027-01-15",
+      "SMCI 24P 2027-01-15",
+      "SMCI 25C 2027-01-08",
       "SMCI 25C 2027-01-15",
       "SMCI 25P 2027-01-15",
       "SMCI 26C 2027-01-15",
+      "SMCI 26P 2027-01-15",
       "SMCI 27C 2027-01-15",
       "UBER 60C 2027-01-15",
       "UBER 60P 2027-01-15",
       "WMT 120P 2027-01-15",
+      "WMT 125C 2027-01-15",
       "XOM 155C 2027-01-15"
     ]
   },
@@ -29032,17 +30487,17 @@
     "discovery_provider": "cboe",
     "fallback_active": false,
     "heartbeat_ts": null,
-    "last_delayed_update": "2026-12-18T18:15:19+00:00",
+    "last_delayed_update": "2026-12-18T18:42:48+00:00",
     "last_realtime_update": null,
-    "observed_lag_sec": 948,
-    "on_delayed_fallback": 21,
-    "open_paper_positions": 21,
-    "provider_quote_ts": "2026-12-18T12:59:31",
+    "observed_lag_sec": 915,
+    "on_delayed_fallback": 23,
+    "open_paper_positions": 23,
+    "provider_quote_ts": "2026-12-18T13:27:33",
     "receiving_realtime": 0,
     "stale_or_disconnected": 0,
-    "workflow_ts": "2026-12-18T18:15:19+00:00"
+    "workflow_ts": "2026-12-18T18:42:48+00:00"
   },
-  "last_scan": "2026-12-18T18:15:19+00:00",
+  "last_scan": "2026-12-18T18:42:48+00:00",
   "meta": {
     "archive_index": "data/archive_index.json",
     "boundary": "Research only. Non-predictive structural screen of long calls & puts. No ranking, no score, no conviction, no direction, no expected return, no recommendation. This is a historical record of what happened after contracts entered the structural filter \u2014 not a forecast of what will.",
@@ -29056,22 +30511,22 @@
       "discovery_provider": "cboe",
       "fallback_active": false,
       "heartbeat_ts": null,
-      "last_delayed_update": "2026-12-18T18:15:19+00:00",
+      "last_delayed_update": "2026-12-18T18:42:48+00:00",
       "last_realtime_update": null,
-      "observed_lag_sec": 948,
-      "on_delayed_fallback": 21,
-      "open_paper_positions": 21,
-      "provider_quote_ts": "2026-12-18T12:59:31",
+      "observed_lag_sec": 915,
+      "on_delayed_fallback": 23,
+      "open_paper_positions": 23,
+      "provider_quote_ts": "2026-12-18T13:27:33",
       "receiving_realtime": 0,
       "stale_or_disconnected": 0,
-      "workflow_ts": "2026-12-18T18:15:19+00:00"
+      "workflow_ts": "2026-12-18T18:42:48+00:00"
     },
-    "generated_at": "2026-12-18T18:15:19+00:00",
-    "last_successful_scan": "2026-12-18T18:15:19+00:00",
+    "generated_at": "2026-12-18T18:42:48+00:00",
+    "last_successful_scan": "2026-12-18T18:42:48+00:00",
     "market_hours": true,
     "paper_live": {
-      "active": 19,
-      "tracked_past_filter": 9,
+      "active": 21,
+      "tracked_past_filter": 8,
       "trailing": 2,
       "waiting": 0
     },
@@ -29123,11 +30578,11 @@
     "provider": "cboe",
     "provider_status": "OK",
     "research_live": {
-      "in_filter": 14,
-      "left_filter": 9
+      "in_filter": 17,
+      "left_filter": 8
     },
     "schema_version": "research-scanner.v3.2",
-    "state_fingerprint": "c58db15490214f7eec7ad408577048c391c16bfc260158a89e397b09438e2dbb",
+    "state_fingerprint": "eb4678ffeec1c0e3056ce50e0091947462ba83d9491bdbd48150c2d605ddce95",
     "thresholds": {
       "dte": [
         21,
@@ -29155,78 +30610,8 @@
       "HIMS"
     ]
   },
-  "recently_exited": [
-    {
-      "contract_id": "HIMS 12P 2027-01-15",
-      "days_qualified": 3,
-      "exit_reason": "premium <$0.75",
-      "exited_at": "2026-12-18T18:15:19+00:00",
-      "expiration": "2027-01-15",
-      "month": "2026-12",
-      "right": "put",
-      "strike": 12.0,
-      "symbol": "HIMS"
-    },
-    {
-      "contract_id": "SMCI 23P 2027-01-15",
-      "days_qualified": 12,
-      "exit_reason": "theta burden too high",
-      "exited_at": "2026-12-18T18:15:19+00:00",
-      "expiration": "2027-01-15",
-      "month": "2026-12",
-      "right": "put",
-      "strike": 23.0,
-      "symbol": "SMCI"
-    },
-    {
-      "contract_id": "SMCI 28C 2027-01-15",
-      "days_qualified": 2,
-      "exit_reason": "theta burden too high",
-      "exited_at": "2026-12-18T18:15:19+00:00",
-      "expiration": "2027-01-15",
-      "month": "2026-12",
-      "right": "call",
-      "strike": 28.0,
-      "symbol": "SMCI"
-    },
-    {
-      "contract_id": "UBER 57.5P 2027-01-15",
-      "days_qualified": 12,
-      "exit_reason": "theta burden too high",
-      "exited_at": "2026-12-18T18:15:19+00:00",
-      "expiration": "2027-01-15",
-      "month": "2026-12",
-      "right": "put",
-      "strike": 57.5,
-      "symbol": "UBER"
-    },
-    {
-      "contract_id": "WMT 125P 2027-01-15",
-      "days_qualified": 13,
-      "exit_reason": "premium >$3.00",
-      "exited_at": "2026-12-18T18:15:19+00:00",
-      "expiration": "2027-01-15",
-      "month": "2026-12",
-      "right": "put",
-      "strike": 125.0,
-      "symbol": "WMT"
-    }
-  ],
+  "recently_exited": [],
   "scan_log": [
-    {
-      "errors": [],
-      "examined": 2902,
-      "exited": 0,
-      "left_filter": 0,
-      "market_hours": false,
-      "new": 0,
-      "observed_lag_sec": 10123,
-      "provider_quote_ts": "2026-11-02T15:59:59",
-      "returned": 0,
-      "status": "OK",
-      "tracked": 52,
-      "ts": "2026-11-02T23:48:42+00:00"
-    },
     {
       "errors": [],
       "examined": 2200,
@@ -32012,6 +33397,20 @@
       "status": "OK",
       "tracked": 25,
       "ts": "2026-12-18T18:15:19+00:00"
+    },
+    {
+      "errors": [],
+      "examined": 2496,
+      "exited": 0,
+      "left_filter": 0,
+      "market_hours": true,
+      "new": 0,
+      "observed_lag_sec": 915,
+      "provider_quote_ts": "2026-12-18T13:27:33",
+      "returned": 1,
+      "status": "OK",
+      "tracked": 23,
+      "ts": "2026-12-18T18:42:48+00:00"
     }
   ]
 }
